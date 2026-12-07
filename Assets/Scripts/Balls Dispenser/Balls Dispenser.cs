@@ -60,6 +60,8 @@ public class BallsDispenser : MonoBehaviour
     Ball ball = BallsPool.Instance.pool.Get();
 
     ball.transform.position = shootPosition.position;
+    
+    ball.Init();
     ball.ApplyForce(force * direction);
   }
 
