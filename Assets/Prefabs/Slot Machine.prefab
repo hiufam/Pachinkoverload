@@ -48,10 +48,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
   slotsTimeGap: 0.5
+  afterSpinTime: 3
+  maxPity: 12
+  range:
+    x: 0
+    y: 5
   slots:
   - {fileID: 4168424887189126069}
   - {fileID: 7070481239729768717}
   - {fileID: 7637523035568791205}
+  currentPity: 0
+  pityIndex: 0
 --- !u!1001 &556626690957598840
 PrefabInstance:
   m_ObjectHideFlags: 0

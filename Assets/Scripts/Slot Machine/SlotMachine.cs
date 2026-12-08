@@ -1,16 +1,24 @@
 using System;
 using System.Collections;
+using Unity.Mathematics;
 using UnityEngine;
 
 public class SlotMachine : MonoBehaviour
 {
   [Header("Attributes")]
   public float slotsTimeGap = 0.5f;
+  public float afterSpinTime = 2f;
+  public int maxPity = 12;
+  public int2 range = new(0, 5);
 
   [Header("Objects")]
   public Slot[] slots;
 
-  public Action OnSpinEnd;
+  [Header("Debug")]
+  public int currentPity = 0;
+  public int pityIndex = 0;
+
+  public Action<SlotItem?> OnSpinEnd;
 
   private Coroutine rotateCoroutine;
 
@@ -31,17 +39,59 @@ public class SlotMachine : MonoBehaviour
     float totalTime = slotsTimeGap * slots.Length;
     int index = 0;
 
+    CheckPityRotateIndex();
+
     while (elapsedTime < totalTime)
     {
       elapsedTime += Time.deltaTime;
 
       if (elapsedTime >= index * slotsTimeGap && index < slots.Length)
       {
-        slots[index].Rotate(3);
+        slots[index].Rotate(GetRotateIndex());
         index++;
       }
 
       yield return null;
+    }
+
+    yield return new WaitForSeconds(afterSpinTime);
+
+    OnSpinEnd?.Invoke(CheckWinningSequence());
+  }
+
+  private int GetRotateIndex()
+  {
+    int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
+    return index;
+  }
+
+  private int CheckPityRotateIndex()
+  {
+    if (currentPity >= maxPity)
+    {
+      pityIndex = UnityEngine.Random.Range(range.x, range.y);
+      currentPity = 0;
+    }
+    else
+    {
+      pityIndex = -1;
+    }
+
+    return pityIndex;  
+  }
+
+
+  private SlotItem? CheckWinningSequence()
+  {
+    if (slots[0].slotItem.id == slots[1].slotItem.id && slots[1].slotItem.id == slots[2].slotItem.id)
+    {
+      currentPity = 0;
+      return slots[0].slotItem;
+    }
+    else
+    {
+      currentPity = Math.Min(currentPity + 1, maxPity);
+      return null;
     }
   }
 }

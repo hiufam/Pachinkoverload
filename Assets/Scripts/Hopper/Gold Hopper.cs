@@ -9,6 +9,9 @@ public class GoldHopper : MonoBehaviour
   public SlotMachine slotMachine;
   public Hopper hopper;
 
+  [Header("Debug")]
+  public bool isOpen = true;
+
   private Animator animator;
 
   private void Awake()
@@ -19,23 +22,36 @@ public class GoldHopper : MonoBehaviour
   private void Start()
   {
     hopper.OnCollect += OnCollectBall;
+    slotMachine.OnSpinEnd += OnSlotMachineEnd;
   }
 
   private void Open()
   {
     animator.ResetTrigger(closeHash);
     animator.SetTrigger(openHash);
+
+    isOpen = true;
   }
 
   private void Close()
   {
     animator.ResetTrigger(openHash);
     animator.SetTrigger(closeHash);
+  
+    isOpen = false;
   }
 
   private void OnCollectBall(Ball ball)
   {
+    if (!isOpen) return;
+
     slotMachine.Spin();
     Close();
+  }
+
+  private void OnSlotMachineEnd(SlotItem? slotItem)
+  {
+    if (isOpen) return;
+    Open();
   }
 }

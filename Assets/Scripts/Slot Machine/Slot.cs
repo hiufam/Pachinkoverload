@@ -32,6 +32,9 @@ public class Slot : MonoBehaviour
   public GameObject content;
   public SlotItem[] slotItems;
 
+  [Header("Debug")]
+  public SlotItem slotItem;
+
   private int rotatePosition;
 
   public SlotItem Rotate(int position)
@@ -41,7 +44,8 @@ public class Slot : MonoBehaviour
 
     StartCoroutine(Rotating(rotatePosition, rotateTimes, rotateSpeed));
 
-    return slotItems[index];
+    slotItem = slotItems[index];
+    return slotItem;
   }
 
   private IEnumerator Rotating(int finalPosition, int rotateTimes, float rotateSpeed)
