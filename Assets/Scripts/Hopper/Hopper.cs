@@ -10,7 +10,13 @@ public class Hopper : MonoBehaviour
     if (collision.TryGetComponent(out Ball ball))
     {
       BallsPool.Instance.pool.Release(ball);
-      OnCollect?.Invoke(ball);
+      Collect(ball);  
     }
+  }
+
+  private void Collect(Ball ball)
+  {
+    QuotaManager.Instance.AddPoint(ball.point);
+    OnCollect?.Invoke(ball);
   }
 }

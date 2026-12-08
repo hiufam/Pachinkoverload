@@ -1,0 +1,92 @@
+using System.Collections;
+using TMPro;
+using UnityEngine;
+
+public class QuotaManager : MonoBehaviour
+{
+  [Header("Attributes")]
+  public int quota;
+  public float quotaTime = 60f;
+
+  [Header("UI")]
+  public TextMeshPro quotaText;
+  public TextMeshPro pointText;
+  public TextMeshProUGUI timeText;
+
+  [Header("Debug")]
+  public int point;
+
+  public static QuotaManager Instance;
+
+  private Coroutine timeCoroutine;
+
+  private void Awake()
+  {
+    Instance = this;
+  }
+
+  public void SetQuota(int value)
+  {
+    quota = value;
+    SetQuotaText();
+  }
+
+  public void AddPoint(int value = 1)
+  {
+    point += value;
+    SetPointText();
+  }
+
+  public void Reset()
+  {
+    point = 0;
+    quota = 0;
+    SetPointText();
+    SetPointText();
+  }
+
+  public void StartTimer()
+  {
+    if (timeCoroutine != null)
+    {
+      StopCoroutine(timeCoroutine);
+      timeCoroutine = null;
+    }
+
+    timeCoroutine = StartCoroutine(Timer());
+  }
+
+  private void SetQuotaText()
+  {
+    string str = string.Format("Quota:\n{0}p", quota.ToString());
+    quotaText.SetText(str);
+  }
+  
+  private void SetPointText()
+  {
+    string str = string.Format("Current:\n{0}p", point.ToString());
+    pointText.SetText(str);
+  }
+
+  private void SetTimeText(float value)
+  {
+    int minutes = (int)(value / 60);
+    int seconds = (int)(value - minutes * 60f);
+
+    string str = string.Format("{0} {1}", minutes.ToString("D2"), seconds.ToString("D2"));
+    timeText.SetText(str);   
+  }
+
+  private IEnumerator Timer()
+  {
+    float elapsedTime = 0f;
+
+    while (elapsedTime < quotaTime)
+    {
+      elapsedTime += Time.deltaTime;
+      
+      SetTimeText(Mathf.Max(0, quotaTime - elapsedTime));
+      yield return null;
+    }
+  }
+}
