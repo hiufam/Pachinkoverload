@@ -16,6 +16,8 @@ public class Hopper : MonoBehaviour
 
   private void Collect(Ball ball)
   {
+    if (QuotaManager.Instance.isOver) return;
+
     QuotaManager.Instance.AddPoint(ball.point);
     OnCollect?.Invoke(ball);
   }

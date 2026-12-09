@@ -16,6 +16,7 @@ public class QuotaManager : MonoBehaviour
 
   [Header("Debug")]
   public int point;
+  public bool isOver = true;
 
   public Action OnTimerEnd;
 
@@ -89,6 +90,8 @@ public class QuotaManager : MonoBehaviour
 
   private IEnumerator Timer()
   {
+    isOver = false;
+
     float elapsedTime = 0f;
 
     while (elapsedTime < quotaTime)
@@ -98,6 +101,8 @@ public class QuotaManager : MonoBehaviour
       SetTimeText(Mathf.Max(0, quotaTime - elapsedTime));
       yield return null;
     }
+
+    isOver = true;
 
     OnTimerEnd?.Invoke();
   }

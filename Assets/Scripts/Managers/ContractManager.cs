@@ -68,6 +68,12 @@ public class ContractManager : MonoBehaviour
   private void CompleteQuota()
   {
     ballsDispenser.Deactivate();
+    contractUI.ResetInput();
+
+    nextQuotaIndex = Math.Min(nextQuotaIndex + 1, quotas.Length - 1);
+    completedQuotas += 1;
+
+    ShowContract();
   }
 
   private void CompleteContract()

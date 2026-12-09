@@ -1061,7 +1061,7 @@ MonoBehaviour:
   remainingTime: 300
   usedTime: 0
   spentTime: 0
-  quotas: 6400000064000000640000006400000064000000
+  quotas: 010000000a000000140000001e00000028000000
   completedQuotas: 0
   nextQuotaIndex: 0
   ballsDispenser: {fileID: 830031263}
@@ -1733,6 +1733,7 @@ MonoBehaviour:
   pointText: {fileID: 1031777580}
   timeText: {fileID: 572560729}
   point: 0
+  isOver: 1
 --- !u!1 &727819720
 GameObject:
   m_ObjectHideFlags: 0

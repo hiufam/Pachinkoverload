@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Rendering;
 
 public class ContractUI : MonoBehaviour
 {
@@ -16,6 +17,11 @@ public class ContractUI : MonoBehaviour
   public UnityAction<string> OnInputValueChange;
 
   private Animator animator;
+
+  public void ResetInput()
+  {
+    inputField.text = "";
+  }
 
   public void SetCompleteQuotas(int finished, int total)
   {
