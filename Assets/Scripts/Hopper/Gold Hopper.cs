@@ -5,6 +5,9 @@ public class GoldHopper : MonoBehaviour
   private readonly static int closeHash = Animator.StringToHash("Close");
   private readonly static int openHash = Animator.StringToHash("Open");
 
+  [Header("Attributes")]
+  public bool doublePoint = false;
+
   [Header("Objects")]
   public SlotMachine slotMachine;
   public Hopper hopper;
@@ -23,6 +26,16 @@ public class GoldHopper : MonoBehaviour
   {
     hopper.OnCollect += OnCollectBall;
     slotMachine.OnSpinEnd += OnSlotMachineEnd;
+
+    GameManager.Instance.OnRoundStart += OnRoundStart;
+  }
+
+  private void OnRoundStart()
+  {
+    if (ItemsManager.Instance.HasItem(ItemType.GoldHopperDoublePoint))
+    {
+      doublePoint = true;
+    }
   }
 
   private void Open()
@@ -45,6 +58,7 @@ public class GoldHopper : MonoBehaviour
   {
     if (!isOpen) return;
 
+    Collect(ball);
     slotMachine.Spin();
     Close();
   }
@@ -53,5 +67,19 @@ public class GoldHopper : MonoBehaviour
   {
     if (isOpen) return;
     Open();
+  }
+
+  private void Collect(Ball ball)
+  {
+    if (QuotaManager.Instance.isOver) return;
+
+    if (doublePoint)
+    {
+      QuotaManager.Instance.AddPoint(ball.point * 2);
+    }
+    else
+    {
+      QuotaManager.Instance.AddPoint(ball.point);      
+    }
   }
 }
