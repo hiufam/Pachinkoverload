@@ -16,8 +16,10 @@ public class BallsDispenser : MonoBehaviour
   public float dispenseRate = 0.5f;
   public float angle = 0f;
   public float force = 0f;
+  public float glorpChance = 0.1f;
   public bool main = false;
-  
+  public bool allowGlorpBall = false;
+
   [Header("Objects")]
   public Transform shootPosition; 
 
@@ -66,6 +68,11 @@ public class BallsDispenser : MonoBehaviour
     if (ItemsManager.Instance.HasItem(ItemType.DispenserFirerateIncrease))
     {
         dispenseRate = 0.12f;
+    }
+
+    if (ItemsManager.Instance.HasItem(ItemType.GlorpBall))
+    {
+      allowGlorpBall = true;
     } 
   }
 
@@ -74,8 +81,14 @@ public class BallsDispenser : MonoBehaviour
     Ball ball = BallsPool.Instance.pool.Get();
 
     ball.transform.position = shootPosition.position;
+
+    bool isGlorpBall = false;
+    if (allowGlorpBall && main)
+    {
+      isGlorpBall = UnityEngine.Random.value < glorpChance;
+    }
     
-    ball.Init();
+    ball.Init(isGlorpBall: isGlorpBall);
     ball.ApplyForce(force * direction);
   }
 
