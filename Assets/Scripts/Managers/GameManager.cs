@@ -25,10 +25,6 @@ public class GameManager : MonoBehaviour
     isGameStarted = true;
 
     ContractManager.Instance.ShowContract();
-
-    // QuotaManager.Instance.Reset();
-    // QuotaManager.Instance.SetQuota(10000);
-    // QuotaManager.Instance.StartTimer();
   }
 
   public void StopGame()

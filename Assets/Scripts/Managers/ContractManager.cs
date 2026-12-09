@@ -13,6 +13,9 @@ public class ContractManager : MonoBehaviour
   public int completedQuotas = 0;
   public int nextQuotaIndex = 0;
 
+  [Header("Objects")]
+  public BallsDispenser ballsDispenser;
+
   [Header("UI")]
   public ContractUI contractUI;
   public ButtonUI confirmButtonUI;
@@ -35,9 +38,14 @@ public class ContractManager : MonoBehaviour
     confirmButtonUI.Close();
   }
 
+  public void FailQuota()
+  {
+    ballsDispenser.Deactivate();
+  }
+
   public void CompleteQuota()
   {
-    
+    ballsDispenser.Deactivate();
   }
 
   public void CompleteContract()
@@ -78,6 +86,14 @@ public class ContractManager : MonoBehaviour
 
   private void ConfirmInformation()
   {
+    QuotaManager.Instance.Reset();
+    QuotaManager.Instance.SetQuota(quotas[nextQuotaIndex]);
+    QuotaManager.Instance.StartTimer(spentTime);
+
+    usedTime += spentTime;
+    spentTime = 0f;
+
+    ballsDispenser.Activate();
   }
 
   private void FillInformation()

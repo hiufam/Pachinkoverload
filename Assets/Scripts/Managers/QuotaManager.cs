@@ -45,8 +45,10 @@ public class QuotaManager : MonoBehaviour
     SetPointText();
   }
 
-  public void StartTimer()
+  public void StartTimer(float time)
   {
+    quotaTime = time;
+
     if (timeCoroutine != null)
     {
       StopCoroutine(timeCoroutine);
