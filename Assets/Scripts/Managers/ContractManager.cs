@@ -8,6 +8,7 @@ public class ContractManager : MonoBehaviour
   [Header("Attributes")]
   public float remainingTime = 300f;
   public float usedTime = 0f;
+  public float spentTime = 0f;
   public int[] quotas;
   public int completedQuotas = 0;
   public int nextQuotaIndex = 0;
@@ -26,7 +27,12 @@ public class ContractManager : MonoBehaviour
 
   public void ConfirmContract()
   {
+    if (spentTime <= 0 || spentTime > remainingTime) return;
+
+    ConfirmInformation();
+
     contractUI.Close();
+    confirmButtonUI.Close();
   }
 
   public void CompleteQuota()
@@ -56,13 +62,22 @@ public class ContractManager : MonoBehaviour
     {
       if (result >= 1 && result <= remainingTime)
       {
+        spentTime = result;
         confirmButtonUI.Open();
       }
-      else
-      {
+      else {
+        spentTime = 0;
         confirmButtonUI.Close();
       }
     }
+    else {
+      spentTime = 0;
+      confirmButtonUI.Close();
+    }
+  }
+
+  private void ConfirmInformation()
+  {
   }
 
   private void FillInformation()

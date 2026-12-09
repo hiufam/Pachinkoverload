@@ -29,7 +29,7 @@ public class ContractUI : MonoBehaviour
 
   public void SetRemainingTime(int value)
   {
-    remainingTimeDisplay.SetText("RemainingTime:\n{0} seconds", value);
+    remainingTimeDisplay.SetText("Remaining Life Time:\n{0} seconds", value);
   }
   public void Open()
   {
@@ -43,14 +43,13 @@ public class ContractUI : MonoBehaviour
     animator.SetTrigger(closeHash); 
   }
 
-  private void Start()
-  {
-    inputField.onValueChanged.AddListener(OnInputValueChange);
-  }
-
   private void Awake()
   {
     animator = GetComponent<Animator>();
   }
 
+  private void Start()
+  {
+    inputField.onValueChanged.AddListener(OnInputValueChange);
+  }
 }

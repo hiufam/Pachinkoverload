@@ -7,6 +7,5 @@ public class Player : MonoBehaviour
 
   private void Start()
   {
-    ballsDispenser.Activate();
   }
 }
