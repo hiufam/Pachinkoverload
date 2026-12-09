@@ -16,6 +16,7 @@ public class BallsDispenser : MonoBehaviour
   public float dispenseRate = 0.5f;
   public float angle = 0f;
   public float force = 0f;
+  public bool main = false;
   
   [Header("Objects")]
   public Transform shootPosition; 
@@ -53,6 +54,19 @@ public class BallsDispenser : MonoBehaviour
       StopCoroutine(dispenseCoroutine);
       dispenseCoroutine = null;
     }
+  }
+
+  private void Start()
+  {
+    GameManager.Instance.OnRoundStart += OnRoundStart; 
+  }
+
+  private void OnRoundStart()
+  {
+    if (ItemsManager.Instance.HasItem(ItemType.DispenserFirerateIncrease))
+    {
+        dispenseRate = 0.12f;
+    } 
   }
 
   private void Shoot(float force, Vector2 direction)
