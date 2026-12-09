@@ -3,6 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+  [Header("UI")]
+  public StartPlankUI startPlankUI;
+
   public static GameManager Instance;
 
   [Header("Debug")]
@@ -13,16 +16,14 @@ public class GameManager : MonoBehaviour
   {
     Instance = this;
   }
-
-  private void Start()
-  {
-    StartGame();
-  }
-
   
   public void StartGame()
   {
     isGameStarted = true;
+
+    startPlankUI.Close();
+
+    ItemsManager.Instance.GenerateCards();
   }
 
   public void StopGame()

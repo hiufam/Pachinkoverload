@@ -46,8 +46,6 @@ public class ItemsManager : MonoBehaviour
     HideCards();
     HideConfirmButton();
 
-    GenerateCards();
-
     confirmButton.OnClick += ConfirmCards;
   }
   
