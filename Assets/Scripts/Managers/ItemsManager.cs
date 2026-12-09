@@ -8,6 +8,7 @@ public class ItemsManager : MonoBehaviour
 {
   [Header("Attributes")]
   public int selectedItemsCount = 1;
+  public Item[] initItems;
 
   [Header("UI")]
   // public ModifiersBar modifiersBar;
@@ -47,6 +48,17 @@ public class ItemsManager : MonoBehaviour
     HideConfirmButton();
 
     confirmButton.OnClick += ConfirmCards;
+
+    // Testing
+    foreach (var item in initItems)
+    {
+      InsertPickedCard(item);
+    }
+  }
+
+  public bool HasItem(ItemType itemType)
+  {
+    return pickedItemsDictionary.ContainsKey(itemType);
   }
   
   public void SelectCard(int index)

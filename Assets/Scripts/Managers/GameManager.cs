@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -11,10 +12,24 @@ public class GameManager : MonoBehaviour
   [Header("Debug")]
   public bool isGamePaused = false;
   public bool isGameStarted = false;
+  public bool isRoundStarted = false;
+
+  public Action OnRoundStart;
 
   private void Awake()
   {
     Instance = this;
+  }
+
+  public void StartRound()
+  {
+    isRoundStarted = true;
+    OnRoundStart?.Invoke();
+  }
+
+  public void EndRound()
+  {
+    isRoundStarted = false;
   }
   
   public void StartGame()

@@ -75,6 +75,8 @@ public class ContractManager : MonoBehaviour
 
     // ShowContract();
     ItemsManager.Instance.GenerateCards();
+
+    GameManager.Instance.EndRound();
   }
 
   private void CompleteContract()
@@ -90,6 +92,8 @@ public class ContractManager : MonoBehaviour
 
     contractUI.Close();
     confirmButtonUI.Close();
+
+    GameManager.Instance.EndRound();
   }
 
   private void ResetContract()
@@ -127,6 +131,8 @@ public class ContractManager : MonoBehaviour
     spentTime = 0f;
 
     ballsDispenser.Activate();
+
+    GameManager.Instance.StartRound();
   }
 
   private void FillInformation()

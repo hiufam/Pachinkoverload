@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8060725707266790242, guid: a6f0f66f98fe165418f7029a93fe9936, type: 3}
-  m_Color: {r: 1, g: 1, b: 0.60784316, a: 1}
+  m_Color: {r: 0.94117653, g: 0.94117653, b: 0.57254905, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -169,3 +169,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60f9c54f1f492cd4aae2ca8c9539ebae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pin
+  point: 0
+  isStartReward: 0
+  rewardColor: {r: 0, g: 1, b: 0.95051575, a: 1}
+  startRewardColor: {r: 0.9817941, g: 0, b: 1, a: 1}
+  impactColor: {r: 1, g: 0, b: 0, a: 1}
+  defaultColor: {r: 0.94117653, g: 0.94117653, b: 0.57254905, a: 1}
+  sprite: {fileID: 5212755012249540242}
