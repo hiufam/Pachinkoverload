@@ -17,8 +17,10 @@ public class BallsDispenser : MonoBehaviour
   public float angle = 0f;
   public float force = 0f;
   public float glorpChance = 0.1f;
+  public float goldBallChance = 0.2f;
   public bool main = false;
   public bool allowGlorpBall = false;
+  public bool allowGoldBall = false;
 
   [Header("Objects")]
   public Transform shootPosition; 
@@ -74,6 +76,11 @@ public class BallsDispenser : MonoBehaviour
     {
       allowGlorpBall = true;
     } 
+
+    if (ItemsManager.Instance.HasItem(ItemType.GoldBallChanceIncrease))
+    {
+      allowGoldBall = true;
+    }
   }
 
   private void Shoot(float force, Vector2 direction)
@@ -83,12 +90,23 @@ public class BallsDispenser : MonoBehaviour
     ball.transform.position = shootPosition.position;
 
     bool isGlorpBall = false;
+    bool isGoldBall = false;
     if (allowGlorpBall && main)
     {
       isGlorpBall = UnityEngine.Random.value < glorpChance;
     }
+
+    if (allowGoldBall && main)
+    {
+      isGoldBall = UnityEngine.Random.value < goldBallChance;
+      
+      if (isGoldBall)
+      {
+        isGlorpBall = false;
+      }
+    }
     
-    ball.Init(isGlorpBall: isGlorpBall);
+    ball.Init(isGlorpBall, isGoldBall);
     ball.ApplyForce(force * direction);
   }
 
