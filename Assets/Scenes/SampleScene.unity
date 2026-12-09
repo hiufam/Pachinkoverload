@@ -1845,6 +1845,9 @@ MonoBehaviour:
   pointText: {fileID: 1031777580}
   timeText: {fileID: 572560729}
   point: 0
+  excessPoints: 0
+  prevPoints: 0
+  prevQuota: 0
   isOver: 1
 --- !u!1 &727819720
 GameObject:
@@ -2633,6 +2636,7 @@ MonoBehaviour:
   initItems:
   - {fileID: 11400000, guid: 8ce54f5008d84524395ffb766291b83b, type: 2}
   - {fileID: 11400000, guid: 7e6fa184d3b007945b82717fd164fbe9, type: 2}
+  - {fileID: 11400000, guid: 98f0c78957f7bc24a8e279ada025acc9, type: 2}
   cards:
   - {fileID: 123063315}
   - {fileID: 804939211}

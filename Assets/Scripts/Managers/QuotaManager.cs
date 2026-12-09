@@ -16,6 +16,9 @@ public class QuotaManager : MonoBehaviour
 
   [Header("Debug")]
   public int point;
+  public int excessPoints = 0;
+  public int prevPoints;
+  public int prevQuota;
   public bool isOver = true;
 
   public Action OnTimerEnd;
@@ -34,10 +37,22 @@ public class QuotaManager : MonoBehaviour
     return point >= quota;
   }
 
+  public int GetExcessPoints()
+  {
+    if (ItemsManager.Instance.HasItem(ItemType.ExcessPointsCarry))
+    {
+      return Math.Max(0, prevPoints - prevQuota);
+    }
+    return 0;
+  }
+
   public void SetQuota(int value)
   {
     quota = value;
+    point = GetExcessPoints();
+
     SetQuotaText();
+    SetPointText();
   }
 
   public void AddPoint(int value = 1)
@@ -48,10 +63,12 @@ public class QuotaManager : MonoBehaviour
 
   public void Reset()
   {
+    prevPoints = point;
+    prevQuota = quota;
     point = 0;
     quota = 0;
     SetPointText();
-    SetPointText();
+    SetQuotaText();
   }
 
   public void StartTimer(float time)
