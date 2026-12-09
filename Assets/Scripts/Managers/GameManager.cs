@@ -23,8 +23,6 @@ public class GameManager : MonoBehaviour
   public void StartGame()
   {
     isGameStarted = true;
-
-    ContractManager.Instance.ShowContract();
   }
 
   public void StopGame()

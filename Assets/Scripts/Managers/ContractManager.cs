@@ -73,7 +73,8 @@ public class ContractManager : MonoBehaviour
     nextQuotaIndex = Math.Min(nextQuotaIndex + 1, quotas.Length - 1);
     completedQuotas += 1;
 
-    ShowContract();
+    // ShowContract();
+    ItemsManager.Instance.GenerateCards();
   }
 
   private void CompleteContract()

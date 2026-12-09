@@ -15,5 +15,5 @@ MonoBehaviour:
   icon: {fileID: 6507836984665211798, guid: 8e89668646bf0a940aac095f414834ca, type: 3}
   IType: 9
   value: 0
-  title: "\u5FEB\u5200\u4E82\u9EBB"
+  title: Flurry of Blades
   description: Add a Tiger button (Collect every visible balls with 5 seconds cooldown)

@@ -12,7 +12,7 @@ public class ItemsManager : MonoBehaviour
   [Header("UI")]
   // public ModifiersBar modifiersBar;
   public Card[] cards = new Card[3];
-  // public CustomButton confirmButton;
+  public ButtonUI confirmButton;
   public GameObject title;
 
   [Header("Reading")]
@@ -47,9 +47,11 @@ public class ItemsManager : MonoBehaviour
     HideConfirmButton();
 
     GenerateCards();
+
+    confirmButton.OnClick += ConfirmCards;
   }
   
-  public void SelectScroll(int index)
+  public void SelectCard(int index)
   {
 
     if (selectedItemIndices.Contains(index))
@@ -77,14 +79,16 @@ public class ItemsManager : MonoBehaviour
     OnSelectScroll?.Invoke(selectedItemIndices);
   }
 
-  public void ConfirmScrolls()
+  public void ConfirmCards()
   {
-    if (selectedItemIndices.Count < 2) return;
+    if (selectedItemIndices.Count < 1) return;
 
     ChooseCards(selectedItemIndices);
   
     selectedItemIndices = new(); 
     HideConfirmButton();
+
+    ContractManager.Instance.ShowContract();
   }
 
   public Item GetPickedItemsByTag(ItemType tag)
@@ -154,12 +158,12 @@ public class ItemsManager : MonoBehaviour
 
   private void HideConfirmButton()
   {
-    // confirmButton.gameObject.SetActive(false);
+    confirmButton.Close();
   }
 
   private void ShowConfirmButton()
   {
-    // confirmButton.gameObject.SetActive(true);
+    confirmButton.Open();
   }
 
   private void ShowTitle()

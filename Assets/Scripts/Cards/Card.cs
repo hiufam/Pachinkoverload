@@ -85,7 +85,7 @@ public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
 
   public void Choose()
   {
-    ItemsManager.Instance.SelectScroll(index);
+    ItemsManager.Instance.SelectCard(index);
 
     if (!ItemsManager.Instance.selectedItemIndices.Contains(index))
     {
