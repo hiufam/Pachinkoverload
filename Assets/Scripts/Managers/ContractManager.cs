@@ -47,6 +47,8 @@ public class ContractManager : MonoBehaviour
 
   private void CheckQuota()
   {
+    QuotaManager.Instance.MultiplyQuota();
+
     if (QuotaManager.Instance.IsQuotaCompleted())
     {
       CompleteQuota();

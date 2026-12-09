@@ -37,6 +37,16 @@ public class QuotaManager : MonoBehaviour
     return point >= quota;
   }
 
+
+  public void MultiplyQuota()
+  {
+    if (ItemsManager.Instance.HasItem(ItemType.FinalPointsMultipiler))
+    {
+      point = (int)(point * 1.5f);
+      SetPointText();
+    }
+  }
+
   public int GetExcessPoints()
   {
     if (ItemsManager.Instance.HasItem(ItemType.ExcessPointsCarry))
