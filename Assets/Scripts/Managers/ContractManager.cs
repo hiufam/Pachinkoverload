@@ -18,7 +18,9 @@ public class ContractManager : MonoBehaviour
 
   [Header("UI")]
   public ContractUI contractUI;
+  public FailContractUI failContractUI;
   public ButtonUI confirmButtonUI;
+  public ButtonUI retryButtonUI;
 
   public static ContractManager Instance;
 
@@ -28,7 +30,52 @@ public class ContractManager : MonoBehaviour
     contractUI.Open();
   }
 
-  public void ConfirmContract()
+  private void Awake()
+  {
+    Instance = this;
+  }
+
+  private void Start()
+  {
+    QuotaManager.Instance.OnTimerEnd += CheckQuota;
+   
+    confirmButtonUI.OnClick += ConfirmContract;
+    retryButtonUI.OnClick += ResetContract;
+
+    contractUI.OnInputValueChange += OnContractTimeValueChange;
+  }
+
+  private void CheckQuota()
+  {
+    if (QuotaManager.Instance.IsQuotaCompleted())
+    {
+      CompleteQuota();
+    } 
+    else
+    {
+      FailQuota();
+    }
+  }
+
+  private void FailQuota()
+  {
+    ballsDispenser.Deactivate();
+
+    failContractUI.Open();
+    retryButtonUI.Open();
+  }
+
+  private void CompleteQuota()
+  {
+    ballsDispenser.Deactivate();
+  }
+
+  private void CompleteContract()
+  {
+    
+  }
+
+  private void ConfirmContract()
   {
     if (spentTime <= 0 || spentTime > remainingTime) return;
 
@@ -38,30 +85,9 @@ public class ContractManager : MonoBehaviour
     confirmButtonUI.Close();
   }
 
-  public void FailQuota()
+  private void ResetContract()
   {
-    ballsDispenser.Deactivate();
-  }
-
-  public void CompleteQuota()
-  {
-    ballsDispenser.Deactivate();
-  }
-
-  public void CompleteContract()
-  {
-    
-  }
-
-  private void Awake()
-  {
-    Instance = this;
-  }
-
-  private void Start()
-  {
-    contractUI.OnInputValueChange += OnContractTimeValueChange;
-    confirmButtonUI.OnClick += ConfirmContract;
+    GameManager.Instance.RestartGame();
   }
 
   private void OnContractTimeValueChange(string value)

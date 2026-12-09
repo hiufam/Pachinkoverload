@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -16,6 +17,8 @@ public class QuotaManager : MonoBehaviour
   [Header("Debug")]
   public int point;
 
+  public Action OnTimerEnd;
+
   public static QuotaManager Instance;
 
   private Coroutine timeCoroutine;
@@ -23,6 +26,11 @@ public class QuotaManager : MonoBehaviour
   private void Awake()
   {
     Instance = this;
+  }
+
+  public bool IsQuotaCompleted()
+  {
+    return point >= quota;
   }
 
   public void SetQuota(int value)
@@ -90,5 +98,7 @@ public class QuotaManager : MonoBehaviour
       SetTimeText(Mathf.Max(0, quotaTime - elapsedTime));
       yield return null;
     }
+
+    OnTimerEnd?.Invoke();
   }
 }
