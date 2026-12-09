@@ -8,9 +8,8 @@ using UnityEngine.UI;
 
 public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, IPointerExitHandler
 {
-  private static readonly int ShakeHash = Animator.StringToHash("Shake");
-  private static readonly int HideHash = Animator.StringToHash("Hide");
-  private static readonly int ShowHash = Animator.StringToHash("Show");
+  private static readonly int closeHash = Animator.StringToHash("Close");
+  private static readonly int openHash = Animator.StringToHash("Open");
 
   [Header("UI")]
   public GameObject icon;
@@ -70,16 +69,16 @@ public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
   public void Hide()
   {
     // gameObject.SetActive(false);
-    // objectAnimator.ResetTrigger(ShowHash);
-    // objectAnimator.SetTrigger(HideHash);
+    objectAnimator.ResetTrigger(openHash);
+    objectAnimator.SetTrigger(closeHash);
     HideOutline();
   }
 
   public void Show()
   {
     // gameObject.SetActive(true);
-    // objectAnimator.ResetTrigger(HideHash);
-    // objectAnimator.SetTrigger(ShowHash);
+    objectAnimator.ResetTrigger(closeHash);
+    objectAnimator.SetTrigger(openHash);
     HideOutline();
   }
 
@@ -112,7 +111,11 @@ public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
     {
       Destroy(icon.transform.GetChild(i).gameObject);
     }
-    Instantiate(item.icon, icon.transform);
+    GameObject customIcon = Instantiate(item.icon, icon.transform);
+    if (customIcon.TryGetComponent(out Image image))
+    {
+      image.SetNativeSize();
+    }
   }
 
   public void OnPointerClick(PointerEventData eventData)

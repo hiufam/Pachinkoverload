@@ -45,6 +45,8 @@ public class ItemsManager : MonoBehaviour
   {
     HideCards();
     HideConfirmButton();
+
+    GenerateCards();
   }
   
   public void SelectScroll(int index)
@@ -101,8 +103,6 @@ public class ItemsManager : MonoBehaviour
     SetCardsItems(items);
     ShowCards();
     ShowTitle();
-
-    GameManager.Instance.PauseGame();
   }
 
   public void ChooseCards(List<int> indices)

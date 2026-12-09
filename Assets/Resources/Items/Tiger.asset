@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47fc6ab7e4db71f40bd39b398dbf1653, type: 3}
   m_Name: Tiger
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  icon: {fileID: 3601286039660011804, guid: b4b9ef65ec1b51844b001c2b7c80cabc, type: 3}
+  icon: {fileID: 6507836984665211798, guid: 8e89668646bf0a940aac095f414834ca, type: 3}
   IType: 9
   value: 0
   title: "\u5FEB\u5200\u4E82\u9EBB"
-  description: Add a Tiger button (Collect every visible balls, 5 seconds cooldown)
+  description: Add a Tiger button (Collect every visible balls with 5 seconds cooldown)

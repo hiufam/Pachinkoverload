@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47fc6ab7e4db71f40bd39b398dbf1653, type: 3}
   m_Name: Glorp Ball
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  icon: {fileID: 3601286039660011804, guid: b4b9ef65ec1b51844b001c2b7c80cabc, type: 3}
+  icon: {fileID: 756826576580969598, guid: b57fd8cfa0aeabe4b823be94818428ce, type: 3}
   IType: 14
   value: 0
   title: Glorp

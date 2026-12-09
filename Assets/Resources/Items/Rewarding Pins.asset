@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47fc6ab7e4db71f40bd39b398dbf1653, type: 3}
   m_Name: Rewarding Pins
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  icon: {fileID: 3601286039660011804, guid: b4b9ef65ec1b51844b001c2b7c80cabc, type: 3}
+  icon: {fileID: 7686999796805863036, guid: 4bb059f59e957eb45aefd19b3f6a513c, type: 3}
   IType: 4
   value: 0
   title: Gaze Bearer

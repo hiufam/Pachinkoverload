@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47fc6ab7e4db71f40bd39b398dbf1653, type: 3}
   m_Name: Dispenser Firerate Increase
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  icon: {fileID: 3601286039660011804, guid: b4b9ef65ec1b51844b001c2b7c80cabc, type: 3}
+  icon: {fileID: 4520171477313250698, guid: afefa3dae6c2f6746811a2cc21aba575, type: 3}
   IType: 1
   value: 0
   title: Mysterious Vendor

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47fc6ab7e4db71f40bd39b398dbf1653, type: 3}
   m_Name: Red Ball
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  icon: {fileID: 3601286039660011804, guid: b4b9ef65ec1b51844b001c2b7c80cabc, type: 3}
+  icon: {fileID: 5371706511332181169, guid: 73ff882d8a0e08a44a5b8ccf85ed8c54, type: 3}
   IType: 3
   value: 0
   title: The Sixth Toe
