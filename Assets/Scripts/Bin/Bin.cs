@@ -13,6 +13,6 @@ public class Bin : MonoBehaviour
 
   private void OnCollect(Ball ball)
   {
-    subBallsDispenser.NormalDispense();
+    subBallsDispenser.NormalDispense(ball);
   }
 }

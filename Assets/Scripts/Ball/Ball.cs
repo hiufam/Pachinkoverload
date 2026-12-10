@@ -7,6 +7,7 @@ public class Ball : MonoBehaviour
   public int point = 1;
   public bool isGlorpBall = false;
   public bool isGoldBall = false;
+  public bool isRubyBall = false;
   public float2 weights;
   public float2 linearDamping;
 
@@ -14,15 +15,17 @@ public class Ball : MonoBehaviour
   public Sprite defaultSprite;
   public Sprite glorpSprite;
   public Sprite goldSprite;
+  public Sprite rubySprite;
 
   private Rigidbody2D rb;
   private Collider2D cl;
   private SpriteRenderer spriteRenderer;
 
-  public void Init(bool isGlorpBall = false, bool isGoldBall = false)
+  public void Init(bool isGlorpBall = false, bool isGoldBall = false, bool isRubyBall = false)
   {
     this.isGlorpBall = isGlorpBall;
     this.isGoldBall = isGoldBall;
+    this.isRubyBall = isRubyBall;
 
     float randomWeight = UnityEngine.Random.Range(weights.x, weights.y);
     float randomLinearDamping = UnityEngine.Random.Range(linearDamping.x, linearDamping.y);
@@ -38,6 +41,11 @@ public class Ball : MonoBehaviour
     {
       spriteRenderer.sprite = goldSprite;
       point = 2;
+    }
+    else if(isRubyBall)
+    {
+      spriteRenderer.sprite = rubySprite;
+      point = 4;
     }
     else
     {

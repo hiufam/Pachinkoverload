@@ -21,6 +21,7 @@ public class BallsDispenser : MonoBehaviour
   public bool main = false;
   public bool allowGlorpBall = false;
   public bool allowGoldBall = false;
+  public bool allowRubyBall = false;
 
   [Header("Objects")]
   public Transform shootPosition; 
@@ -60,9 +61,9 @@ public class BallsDispenser : MonoBehaviour
     }
   }
 
-  public void NormalDispense()
+  public void NormalDispense(Ball collectedBall = null)
   {
-    Shoot(force, direction);
+    Shoot(force, direction, collectedBall);
   }
 
   private void Start()
@@ -92,9 +93,14 @@ public class BallsDispenser : MonoBehaviour
     {
       allowGoldBall = true;
     }
+
+    if (ItemsManager.Instance.HasItem(ItemType.Redball))
+    {
+      allowRubyBall = true;
+    }
   }
 
-  private void Shoot(float force, Vector2 direction)
+  private void Shoot(float force, Vector2 direction, Ball collectedBall = null)
   {
     Ball ball = BallsPool.Instance.pool.Get();
 
@@ -102,6 +108,7 @@ public class BallsDispenser : MonoBehaviour
 
     bool isGlorpBall = false;
     bool isGoldBall = false;
+    bool isRubyBall = false;
 
     if (allowGlorpBall && main)
     {
@@ -121,9 +128,15 @@ public class BallsDispenser : MonoBehaviour
     if (!main)
     {
       isGoldBall = true;
+
+      if (allowRubyBall && (collectedBall.isGoldBall || collectedBall.isRubyBall))
+      {
+        isRubyBall = true;
+        isGoldBall = false;
+      }
     }
     
-    ball.Init(isGlorpBall, isGoldBall);
+    ball.Init(isGlorpBall, isGoldBall, isRubyBall);
     ball.ApplyForce(force * direction);
   }
 

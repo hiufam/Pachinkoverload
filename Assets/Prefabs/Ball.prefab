@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7282892700170619612, guid: 63da0a1afa78333479671436aa50e1cb, type: 3}
+  m_Sprite: {fileID: 2554632526290686745, guid: 36f43c50e05f1c34a8b6edaf092a4b3c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -172,6 +172,7 @@ MonoBehaviour:
   point: 1
   isGlorpBall: 0
   isGoldBall: 0
+  isRubyBall: 0
   weights:
     x: 0.39
     y: 0.41
@@ -181,3 +182,4 @@ MonoBehaviour:
   defaultSprite: {fileID: -3919779002189068522, guid: 178b604b3a6e37b4597e4ed9a6efe744, type: 3}
   glorpSprite: {fileID: 7282892700170619612, guid: 63da0a1afa78333479671436aa50e1cb, type: 3}
   goldSprite: {fileID: 3224573921741344401, guid: 6451dec9672816c4b8669a3ed9855915, type: 3}
+  rubySprite: {fileID: 2554632526290686745, guid: 36f43c50e05f1c34a8b6edaf092a4b3c, type: 3}
