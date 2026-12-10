@@ -22,6 +22,8 @@ public class BallsDispenser : MonoBehaviour
   public bool allowGlorpBall = false;
   public bool allowGoldBall = false;
   public bool allowRubyBall = false;
+  public bool onlyGoldBall = false;
+  public bool onlyNormalBall = false;
 
   [Header("Objects")]
   public Transform shootPosition; 
@@ -134,6 +136,18 @@ public class BallsDispenser : MonoBehaviour
         isRubyBall = true;
         isGoldBall = false;
       }
+    }
+
+    if (onlyGoldBall)
+    {
+      isGoldBall = true;
+    }
+
+    if (onlyNormalBall)
+    {
+      isGlorpBall = false;
+      isGoldBall = false;
+      isRubyBall = false;
     }
     
     ball.Init(isGlorpBall, isGoldBall, isRubyBall);

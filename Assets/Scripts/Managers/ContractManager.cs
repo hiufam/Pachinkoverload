@@ -94,8 +94,6 @@ public class ContractManager : MonoBehaviour
 
     contractUI.Close();
     confirmButtonUI.Close();
-
-    GameManager.Instance.EndRound();
   }
 
   private void ResetContract()
