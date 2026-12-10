@@ -85,6 +85,11 @@ public class QuotaManager : MonoBehaviour
   {
     quotaTime = time;
 
+    if (ItemsManager.Instance.HasItem(ItemType.StartTimeIncrease))
+    {
+      quotaTime += 16f;
+    }
+
     if (timeCoroutine != null)
     {
       StopCoroutine(timeCoroutine);

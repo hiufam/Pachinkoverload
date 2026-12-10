@@ -16,4 +16,4 @@ MonoBehaviour:
   IType: 7
   value: 0
   title: The Changing Past
-  description: Add 20 seconds to timer on round start
+  description: Add 16 seconds to timer on round start
