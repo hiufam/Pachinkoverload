@@ -33,6 +33,11 @@ public class SlotMachine : MonoBehaviour
     StartCoroutine(Rotate());
   }
 
+  private void Start()
+  {
+    GameManager.Instance.OnRoundStart += OnRoundStart;
+  }
+
   private IEnumerator Rotate()
   {
     float elapsedTime = 0f;
@@ -57,6 +62,14 @@ public class SlotMachine : MonoBehaviour
     yield return new WaitForSeconds(afterSpinTime);
 
     OnSpinEnd?.Invoke(CheckWinningSequence());
+  }
+
+  private void OnRoundStart()
+  {
+    if (ItemsManager.Instance.HasItem(ItemType.GuaranteeFirstMatchThree))
+    {
+      currentPity = maxPity;
+    }
   }
 
   private int GetRotateIndex()
