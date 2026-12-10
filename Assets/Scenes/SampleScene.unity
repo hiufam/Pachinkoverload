@@ -981,6 +981,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bin (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1218249257088847813, guid: 35bec0e8c1e7aec4b945b634f223eb2f, type: 3}
+      propertyPath: subBallsDispenser
+      value: 
+      objectReference: {fileID: 1025520619}
     - target: {fileID: 1283305821494218322, guid: 35bec0e8c1e7aec4b945b634f223eb2f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.5
@@ -2641,6 +2645,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 94ed9fe7e62b594498c6ced52da28168, type: 2}
   - {fileID: 11400000, guid: c27adc7772050974d84fe3c905e0ad84, type: 2}
   - {fileID: 11400000, guid: ba5d8b502eb42f448b0d8c1b4aacaaf9, type: 2}
+  - {fileID: 11400000, guid: 7071fdb920df0c84f9c3b4799d1f71ef, type: 2}
   cards:
   - {fileID: 123063315}
   - {fileID: 804939211}
@@ -2784,6 +2789,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 408542811042071212, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+      propertyPath: angle
+      value: 180
+      objectReference: {fileID: 0}
     - target: {fileID: 1110645638037265786, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
       propertyPath: m_Name
       value: Balls Dispenser (1)
@@ -2828,6 +2837,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 24
       objectReference: {fileID: 0}
+    - target: {fileID: 4784061245134961176, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 4784061245134961176, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.03
+      objectReference: {fileID: 0}
     - target: {fileID: 8149294377917475035, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
       propertyPath: m_FlipX
       value: 0
@@ -2837,6 +2854,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+--- !u!114 &1025520619 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 408542811042071212, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+  m_PrefabInstance: {fileID: 1025520618}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4539dd0802a6f04eabb986b459d6449, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallsDispenser
 --- !u!114 &1031777580 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3906707507427083367, guid: 9668f5169d9d74c4da9e7d3e9ab21e97, type: 3}
@@ -5511,6 +5539,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bin
       objectReference: {fileID: 0}
+    - target: {fileID: 1218249257088847813, guid: 35bec0e8c1e7aec4b945b634f223eb2f, type: 3}
+      propertyPath: subBallsDispenser
+      value: 
+      objectReference: {fileID: 1025520619}
     - target: {fileID: 1283305821494218322, guid: 35bec0e8c1e7aec4b945b634f223eb2f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5

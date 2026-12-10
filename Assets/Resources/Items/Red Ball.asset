@@ -16,5 +16,5 @@ MonoBehaviour:
   IType: 3
   value: 0
   title: The Sixth Toe
-  description: When a gold ball is collected by a gold bin, dispense a red ball (+4
-    point when collected)
+  description: When a gold ball is collected by a gold bin, dispense a ruby ball
+    (+4 point when collected)

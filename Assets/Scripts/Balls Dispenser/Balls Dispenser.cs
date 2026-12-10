@@ -60,9 +60,20 @@ public class BallsDispenser : MonoBehaviour
     }
   }
 
+  public void NormalDispense()
+  {
+    Shoot(force, direction);
+  }
+
   private void Start()
   {
     GameManager.Instance.OnRoundStart += OnRoundStart; 
+
+    float radians = angle * Mathf.Deg2Rad;
+    direction = new Vector2((float)Math.Cos(radians), (float)Math.Sin(radians));
+
+    // Debug
+    debugNode.direction = direction;
   }
 
   private void OnRoundStart()
@@ -91,6 +102,7 @@ public class BallsDispenser : MonoBehaviour
 
     bool isGlorpBall = false;
     bool isGoldBall = false;
+
     if (allowGlorpBall && main)
     {
       isGlorpBall = UnityEngine.Random.value < glorpChance;
@@ -104,6 +116,11 @@ public class BallsDispenser : MonoBehaviour
       {
         isGlorpBall = false;
       }
+    }
+
+    if (!main)
+    {
+      isGoldBall = true;
     }
     
     ball.Init(isGlorpBall, isGoldBall);
