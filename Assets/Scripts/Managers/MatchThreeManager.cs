@@ -56,7 +56,16 @@ public class MatchThreeManager : MonoBehaviour
       case SlotItemType.MultiplyTwo:
         MultiplyTwo();
         break;
+
+      case SlotItemType.TimeAdd:
+        TimeAdd();
+        break;
     }
+  }
+
+  private void TimeAdd()
+  {
+    QuotaManager.Instance.StartTimer(QuotaManager.Instance.remainingTime + 30f, checkItem: false);
   }
 
   private void MultiplyTwo()

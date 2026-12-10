@@ -20,6 +20,7 @@ public class QuotaManager : MonoBehaviour
   public int prevPoints;
   public int prevQuota;
   public bool isOver = true;
+  public float remainingTime = 0f;
 
   public Action OnTimerEnd;
 
@@ -81,11 +82,11 @@ public class QuotaManager : MonoBehaviour
     SetQuotaText();
   }
 
-  public void StartTimer(float time)
+  public void StartTimer(float time, bool checkItem = true)
   {
     quotaTime = time;
 
-    if (ItemsManager.Instance.HasItem(ItemType.StartTimeIncrease))
+    if (ItemsManager.Instance.HasItem(ItemType.StartTimeIncrease) && checkItem)
     {
       quotaTime += 16f;
     }
@@ -129,8 +130,10 @@ public class QuotaManager : MonoBehaviour
     while (elapsedTime < quotaTime)
     {
       elapsedTime += Time.deltaTime;
+
+      remainingTime = quotaTime - elapsedTime;
       
-      SetTimeText(Mathf.Max(0, quotaTime - elapsedTime));
+      SetTimeText(Mathf.Max(0, remainingTime));
       yield return null;
     }
 
