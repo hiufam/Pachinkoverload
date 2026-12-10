@@ -52,7 +52,16 @@ public class MatchThreeManager : MonoBehaviour
       case SlotItemType.Jackpot:
         Jackpot();
         break;
+
+      case SlotItemType.MultiplyTwo:
+        MultiplyTwo();
+        break;
     }
+  }
+
+  private void MultiplyTwo()
+  {
+    QuotaManager.Instance.point *= 2;
   }
 
   private void Jackpot()
