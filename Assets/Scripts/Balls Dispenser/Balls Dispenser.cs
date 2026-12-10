@@ -129,7 +129,7 @@ public class BallsDispenser : MonoBehaviour
     {
       isGoldBall = true;
 
-      if (allowRubyBall && (collectedBall.isGoldBall || collectedBall.isRubyBall))
+      if (allowRubyBall && collectedBall && (collectedBall.isGoldBall || collectedBall.isRubyBall))
       {
         isRubyBall = true;
         isGoldBall = false;
