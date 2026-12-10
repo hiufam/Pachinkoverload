@@ -1381,7 +1381,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 772aecfa345047d468d35ae0ce221e12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MatchThreeManager
-  dispenseTime: 3
+  dispenseTime: 3.5
   dispenseRate: 0.1
   additionalBallsSpawnPoints:
   - {fileID: 40408746}
@@ -2050,6 +2050,7 @@ MonoBehaviour:
   prevPoints: 0
   prevQuota: 0
   isOver: 1
+  remainingTime: 0
 --- !u!1 &727819720
 GameObject:
   m_ObjectHideFlags: 0
@@ -6337,6 +6338,10 @@ PrefabInstance:
     - target: {fileID: 5750599815922807625, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
+      propertyPath: maxPity
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6282877306421959842, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
       propertyPath: m_Name

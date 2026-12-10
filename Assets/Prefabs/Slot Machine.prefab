@@ -49,7 +49,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
   slotsTimeGap: 0.5
   afterSpinTime: 3
-  maxPity: 12
+  maxPity: 10
   range:
     x: 0
     y: 5

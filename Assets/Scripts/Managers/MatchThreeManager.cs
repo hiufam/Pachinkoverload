@@ -64,7 +64,36 @@ public class MatchThreeManager : MonoBehaviour
       case SlotItemType.NormalBall:
         NormalBall();
         break;
+
+      case SlotItemType.GoldBall:
+        GoldBall();
+        break;
     }
+  }
+
+  private void GoldBall()
+  {
+    foreach (var ballsDispenser in ballsDispensers)
+    {
+      ballsDispenser.onlyGoldBall = true;
+
+      if (!ballsDispenser.main)
+      {
+        ballsDispenser.Activate();
+      }
+    }
+
+    StartCoroutine(Timer(dispenseTime, () =>
+    {      
+      foreach (var ballsDispenser in ballsDispensers)
+      {
+        ballsDispenser.onlyGoldBall = false;
+        if (!ballsDispenser.main)
+        {
+          ballsDispenser.Deactivate();
+        }
+      }
+    })); 
   }
 
   private void NormalBall()
@@ -118,7 +147,7 @@ public class MatchThreeManager : MonoBehaviour
     Ball ball = BallsPool.Instance.pool.Get();
 
     ball.transform.position = position;    
-    ball.Init(false, slotItemValue == SlotItemType.Jackpot, false);
+    ball.Init(false, slotItemValue == SlotItemType.Jackpot || slotItemValue == SlotItemType.GoldBall, false);
   }
 
 
