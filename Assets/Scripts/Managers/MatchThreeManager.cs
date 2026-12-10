@@ -60,7 +60,18 @@ public class MatchThreeManager : MonoBehaviour
       case SlotItemType.TimeAdd:
         TimeAdd();
         break;
+
+      case SlotItemType.NormalBall:
+        NormalBall();
+        break;
     }
+  }
+
+  private void NormalBall()
+  {
+    Activate();
+
+    StartCoroutine(Timer(dispenseTime, Deactivate));
   }
 
   private void TimeAdd()
