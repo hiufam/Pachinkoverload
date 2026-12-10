@@ -5,6 +5,9 @@ public class Pin : MonoBehaviour
 {
   [Header("Attributes")]
   public int point = 0;
+  public float rewardPinInterval = 2f;
+  public float rewardPinChance = 0.2f;
+  public bool isNormalReward = false;
   public bool isStartReward = false;
   public Color rewardColor;
   public Color startRewardColor;
@@ -15,6 +18,7 @@ public class Pin : MonoBehaviour
   public SpriteRenderer sprite;
 
   private Coroutine flickerCoroutine;
+  private Coroutine normalRewardCoroutine;
 
   private void Start()
   {
@@ -28,6 +32,16 @@ public class Pin : MonoBehaviour
       isStartReward = true;
       sprite.color = startRewardColor;
     }
+
+    if (ItemsManager.Instance.HasItem(ItemType.RewardingPins))
+    {
+      StartRewardChance();
+    }
+  }
+
+  private void OnRoundEnd()
+  {
+    StopRewardChance();
   }
 
   private void OnCollisionEnter2D(Collision2D collision)
@@ -43,6 +57,12 @@ public class Pin : MonoBehaviour
       QuotaManager.Instance.AddPoint(4);
       isStartReward = false;
     }
+
+    if (isNormalReward)
+    {
+      QuotaManager.Instance.AddPoint(1);
+      isNormalReward = false;
+    }
   }
 
   private void StartFlicker()
@@ -53,6 +73,23 @@ public class Pin : MonoBehaviour
     }
   }
 
+  private void StartRewardChance()
+  {
+    if (normalRewardCoroutine == null)
+    {
+      normalRewardCoroutine = StartCoroutine(RewardChance(rewardPinInterval, rewardPinChance));
+    }
+  }
+
+  private void StopRewardChance()
+  {
+    if (normalRewardCoroutine != null)
+    {
+      StopCoroutine(normalRewardCoroutine);
+      normalRewardCoroutine = null;
+    }
+  }
+
   private IEnumerator Flicker(Color endColor, float time = 0.1f)
   {
     sprite.color = impactColor;
@@ -60,5 +97,30 @@ public class Pin : MonoBehaviour
     sprite.color = endColor;
 
     flickerCoroutine = null;
+  }
+
+  private IEnumerator RewardChance(float time, float chance)
+  {
+    float elapsedTime = 0f;
+
+    while (elapsedTime < time)
+    {
+      yield return new WaitWhile(() => isStartReward || isNormalReward);
+
+      elapsedTime += Time.deltaTime;
+
+      if (elapsedTime >= time)
+      {
+        float value = UnityEngine.Random.value;
+        if (value <= chance)
+        {
+          isNormalReward = true;
+          sprite.color = rewardColor;
+        }
+        elapsedTime = 0f;
+      }
+
+      yield return null;
+    }
   }
 }

@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
   public bool isRoundStarted = false;
 
   public Action OnRoundStart;
+  public Action OnRoundEnd;
 
   private void Awake()
   {
@@ -30,6 +31,7 @@ public class GameManager : MonoBehaviour
   public void EndRound()
   {
     isRoundStarted = false;
+    OnRoundEnd?.Invoke();
   }
   
   public void StartGame()

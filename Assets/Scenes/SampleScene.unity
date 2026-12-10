@@ -2646,6 +2646,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c27adc7772050974d84fe3c905e0ad84, type: 2}
   - {fileID: 11400000, guid: ba5d8b502eb42f448b0d8c1b4aacaaf9, type: 2}
   - {fileID: 11400000, guid: 7d8cc9711678b0140b22eec8c65364ae, type: 2}
+  - {fileID: 11400000, guid: d895aa2194c1aec489465d66a58e2b62, type: 2}
+  - {fileID: 11400000, guid: 3200b43ee048312498c500e8445a47f2, type: 2}
   cards:
   - {fileID: 123063315}
   - {fileID: 804939211}

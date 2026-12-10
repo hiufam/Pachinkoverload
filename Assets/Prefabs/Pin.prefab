@@ -170,6 +170,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pin
   point: 0
+  rewardPinInterval: 2
+  rewardPinChance: 0.2
+  isNormalReward: 0
   isStartReward: 0
   rewardColor: {r: 0, g: 1, b: 0.95051575, a: 1}
   startRewardColor: {r: 0.9817941, g: 0, b: 1, a: 1}
