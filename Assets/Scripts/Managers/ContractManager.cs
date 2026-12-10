@@ -107,7 +107,7 @@ public class ContractManager : MonoBehaviour
   {
     if (int.TryParse(value, out int result))
     {
-      if (result >= 1 && result <= remainingTime)
+      if (result >= 1 && result <= (remainingTime - usedTime))
       {
         spentTime = result;
         confirmButtonUI.Open();
