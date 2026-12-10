@@ -111,6 +111,7 @@ public class ItemsManager : MonoBehaviour
 
   public void GenerateCards()
   {
+    // WARNING: WILL NOT HANDLE CASE WHERE THERE IS ZERO ITEM BECAUSE I AM LAZY
     Item[] items = GetRandomItems();
 
     SetPickableItems(items);
@@ -204,13 +205,17 @@ public class ItemsManager : MonoBehaviour
 
   private Item[] GetRandomItems(int count = 3)
   {
+    LoadAvailableItems();
+
     List<int> randomIndices = new();
     Item[] pickedItems = new Item[count];
 
+    if (availableItems.Length == 0) return pickableItems;
+
     List<int> indices = new();
-    for (int i = 0; i < availableItems.Length; i++)
+    for (int i = 0; i < count; i++)
     {
-      indices.Add(i);
+      indices.Add(i % availableItems.Length);
     }
 
     for (int i = 0; i < count; i++)
@@ -247,8 +252,6 @@ public class ItemsManager : MonoBehaviour
         itemsDictionary.Add(itemType, item);
       }
     }
-
-    LoadAvailableItems();
   }
 
   private void LoadAvailableItems()
@@ -256,6 +259,8 @@ public class ItemsManager : MonoBehaviour
     List<Item> items = new();
     foreach (var key in itemsDictionary.Keys)
     {
+      if (pickedItemsDictionary.ContainsKey(key)) continue;
+
       items.Add(itemsDictionary[key]);
     }
 
