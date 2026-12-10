@@ -66,6 +66,11 @@ public class SlotMachine : MonoBehaviour
 
   private void OnRoundStart()
   {
+    if (ItemsManager.Instance.HasItem(ItemType.MatchThreeChanceIncrease))
+    {
+      maxPity = 6;
+    }
+
     if (ItemsManager.Instance.HasItem(ItemType.GuaranteeFirstMatchThree))
     {
       currentPity = maxPity;
