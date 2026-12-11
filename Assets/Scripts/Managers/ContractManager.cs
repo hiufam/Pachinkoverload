@@ -26,6 +26,9 @@ public class ContractManager : MonoBehaviour
 
   public static ContractManager Instance;
 
+  public Action OnQuotaCompleted;
+  public Action OnQuotaFailed;
+
   public void ShowContract()
   {
     FillInformation();
@@ -67,6 +70,8 @@ public class ContractManager : MonoBehaviour
 
     failContractUI.Open();
     retryButtonUI.Open();
+
+    OnQuotaFailed?.Invoke();
   }
 
   private void CompleteQuota()
@@ -81,13 +86,14 @@ public class ContractManager : MonoBehaviour
 
     GameManager.Instance.EndRound();
 
-    StartCoroutine(Delay(1f, () =>
+    StartCoroutine(Delay(2f, () =>
     {
       completeQuotaStickerUI.Close();
       ItemsManager.Instance.GenerateCards();
     }));
     // ShowContract();
 
+    OnQuotaCompleted?.Invoke();
   }
 
   private void CompleteContract()
