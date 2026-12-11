@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Diagnostics.Contracts;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -21,6 +22,7 @@ public class ContractManager : MonoBehaviour
   public FailContractUI failContractUI;
   public ButtonUI confirmButtonUI;
   public ButtonUI retryButtonUI;
+  public StickerUI completeQuotaStickerUI;
 
   public static ContractManager Instance;
 
@@ -75,10 +77,17 @@ public class ContractManager : MonoBehaviour
     nextQuotaIndex = Math.Min(nextQuotaIndex + 1, quotas.Length - 1);
     completedQuotas += 1;
 
-    // ShowContract();
-    ItemsManager.Instance.GenerateCards();
+    completeQuotaStickerUI.Open();
 
     GameManager.Instance.EndRound();
+
+    StartCoroutine(Delay(1f, () =>
+    {
+      completeQuotaStickerUI.Close();
+      ItemsManager.Instance.GenerateCards();
+    }));
+    // ShowContract();
+
   }
 
   private void CompleteContract()
@@ -140,5 +149,11 @@ public class ContractManager : MonoBehaviour
     contractUI.SetCompleteQuotas(completedQuotas, quotas.Length);
     contractUI.SetNextRequiredQuota(quotas[nextQuotaIndex]);
     contractUI.SetRemainingTime((int)(remainingTime - usedTime));
+  }
+
+  private IEnumerator Delay(float time = 2f, Action action = null)
+  {
+    yield return new WaitForSeconds(time);
+    action?.Invoke();
   }
 }
