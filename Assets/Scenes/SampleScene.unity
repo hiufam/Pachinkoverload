@@ -3714,6 +3714,54 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30bf68ee3f96b2b44918b6eb39597916, type: 3}
+--- !u!1 &938282617
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 938282619}
+  - component: {fileID: 938282618}
+  m_Layer: 0
+  m_Name: SoundFX Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &938282618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938282617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c90fe5062dedae74ba094ba6dd3fcc9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundFXManager
+  maxDuplicatedSoundClips: 7
+  audibleRadius: 25
+  soundFXObject: {fileID: 624239554123303084, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+  soundPrefab: {fileID: 2117062312794768273, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+--- !u!4 &938282619
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938282617}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &987407481
 GameObject:
   m_ObjectHideFlags: 0
@@ -8741,6 +8789,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 92446feb453e7ba4b996f6925f474819, type: 3}
+--- !u!1001 &6727331942747436687
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3710356774200101956, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_Name
+      value: Sound Object
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6020208087026580139, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
 --- !u!1001 &6736757392757352721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9517,6 +9622,7 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1410922179}
   - {fileID: 1068114343}
+  - {fileID: 938282619}
   - {fileID: 711072427}
   - {fileID: 377841997}
   - {fileID: 987407482}
@@ -9555,3 +9661,4 @@ SceneRoots:
   - {fileID: 7623702651287549807}
   - {fileID: 3324094997734338207}
   - {fileID: 591720478503916354}
+  - {fileID: 6727331942747436687}
