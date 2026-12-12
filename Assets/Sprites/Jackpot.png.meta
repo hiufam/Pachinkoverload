@@ -1,0 +1,3341 @@
+fileFormatVersion: 2
+guid: b3b1f4675b9dce347ae4981365bc040f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2326384121123597368
+    second: Jackpot_0
+  - first:
+      213: 2277603349696915889
+    second: Jackpot_1
+  - first:
+      213: -6974502900156523976
+    second: Jackpot_2
+  - first:
+      213: -6781080531288076330
+    second: Jackpot_3
+  - first:
+      213: 2816976312252302864
+    second: Jackpot_4
+  - first:
+      213: -247857669480430328
+    second: Jackpot_5
+  - first:
+      213: 4856789694303923415
+    second: Jackpot_6
+  - first:
+      213: -9097903008642684174
+    second: Jackpot_7
+  - first:
+      213: -6568581204041752309
+    second: Jackpot_8
+  - first:
+      213: -8233561491043726596
+    second: Jackpot_9
+  - first:
+      213: 7808511057746097320
+    second: Jackpot_10
+  - first:
+      213: 7024153786544606300
+    second: Jackpot_11
+  - first:
+      213: 6629174224729366435
+    second: Jackpot_12
+  - first:
+      213: 6507088893978095494
+    second: Jackpot_13
+  - first:
+      213: -6180131088883942321
+    second: Jackpot_14
+  - first:
+      213: 6128025901555753697
+    second: Jackpot_15
+  - first:
+      213: -6214892750712950761
+    second: Jackpot_16
+  - first:
+      213: 8600642073997065977
+    second: Jackpot_17
+  - first:
+      213: -5676007503445376180
+    second: Jackpot_18
+  - first:
+      213: 6158150395157418077
+    second: Jackpot_19
+  - first:
+      213: 980436318895337995
+    second: Jackpot_20
+  - first:
+      213: -4415018872082575458
+    second: Jackpot_21
+  - first:
+      213: 4940894742144319685
+    second: Jackpot_22
+  - first:
+      213: 4066594001915145007
+    second: Jackpot_23
+  - first:
+      213: 5731413024683021811
+    second: Jackpot_24
+  - first:
+      213: 8622881320907385314
+    second: Jackpot_25
+  - first:
+      213: -5424725482210584823
+    second: Jackpot_26
+  - first:
+      213: -8755370929393480883
+    second: Jackpot_27
+  - first:
+      213: -5504952121417364851
+    second: Jackpot_28
+  - first:
+      213: -2302625152881560576
+    second: Jackpot_29
+  - first:
+      213: 4357724832539049236
+    second: Jackpot_30
+  - first:
+      213: -5206161358764656917
+    second: Jackpot_31
+  - first:
+      213: 5389680581971875695
+    second: Jackpot_32
+  - first:
+      213: 6070954786946629906
+    second: Jackpot_33
+  - first:
+      213: 21161600074337272
+    second: Jackpot_34
+  - first:
+      213: -3537888000271531981
+    second: Jackpot_35
+  - first:
+      213: 2109443913275514902
+    second: Jackpot_36
+  - first:
+      213: -3085014211573025798
+    second: Jackpot_37
+  - first:
+      213: -4301342210027681652
+    second: Jackpot_38
+  - first:
+      213: -5012758207832660785
+    second: Jackpot_39
+  - first:
+      213: 6600938142147158538
+    second: Jackpot_40
+  - first:
+      213: -6813107383467567933
+    second: Jackpot_41
+  - first:
+      213: 6181336631445617691
+    second: Jackpot_42
+  - first:
+      213: 5193068211330578205
+    second: Jackpot_43
+  - first:
+      213: 7919210666191963751
+    second: Jackpot_44
+  - first:
+      213: -3465393559685749578
+    second: Jackpot_45
+  - first:
+      213: 288510577267843791
+    second: Jackpot_46
+  - first:
+      213: 85508830338190730
+    second: Jackpot_47
+  - first:
+      213: 163727395105896149
+    second: Jackpot_48
+  - first:
+      213: 1661231056702826751
+    second: Jackpot_49
+  - first:
+      213: -270439384645302611
+    second: Jackpot_50
+  - first:
+      213: 7135273333439908842
+    second: Jackpot_51
+  - first:
+      213: 6331862838125061700
+    second: Jackpot_52
+  - first:
+      213: 2069827848242290773
+    second: Jackpot_53
+  - first:
+      213: -7558809879327277726
+    second: Jackpot_54
+  - first:
+      213: -3209324793635388546
+    second: Jackpot_55
+  - first:
+      213: -3860531963569233864
+    second: Jackpot_56
+  - first:
+      213: -858724549960065075
+    second: Jackpot_57
+  - first:
+      213: -4804492085976391673
+    second: Jackpot_58
+  - first:
+      213: -2163162936705169434
+    second: Jackpot_59
+  - first:
+      213: -1460250582538677970
+    second: Jackpot_60
+  - first:
+      213: -5496978642536505634
+    second: Jackpot_61
+  - first:
+      213: 4312872061414204955
+    second: Jackpot_62
+  - first:
+      213: 6955334258093817487
+    second: Jackpot_63
+  - first:
+      213: 3179900753273271571
+    second: Jackpot_64
+  - first:
+      213: 2018740262865746606
+    second: Jackpot_65
+  - first:
+      213: 5936960355605513954
+    second: Jackpot_66
+  - first:
+      213: 5473231648302893582
+    second: Jackpot_67
+  - first:
+      213: -5624840114203581143
+    second: Jackpot_68
+  - first:
+      213: 8136945427537312055
+    second: Jackpot_69
+  - first:
+      213: -4199583345758361946
+    second: Jackpot_70
+  - first:
+      213: 4462496612345084395
+    second: Jackpot_71
+  - first:
+      213: 3172452332561238335
+    second: Jackpot_72
+  - first:
+      213: 8091718717729045995
+    second: Jackpot_73
+  - first:
+      213: 3657287643016174336
+    second: Jackpot_74
+  - first:
+      213: -552480199146156776
+    second: Jackpot_75
+  - first:
+      213: -8852235521134227151
+    second: Jackpot_76
+  - first:
+      213: -7428518151622642018
+    second: Jackpot_77
+  - first:
+      213: 5007455704638978874
+    second: Jackpot_78
+  - first:
+      213: 6161524156011662562
+    second: Jackpot_79
+  - first:
+      213: -7564828537546537965
+    second: Jackpot_80
+  - first:
+      213: 4392153991847754729
+    second: Jackpot_81
+  - first:
+      213: 4457371212560406573
+    second: Jackpot_82
+  - first:
+      213: 35102083225787378
+    second: Jackpot_83
+  - first:
+      213: -9010945310360363419
+    second: Jackpot_84
+  - first:
+      213: -659506783361956870
+    second: Jackpot_85
+  - first:
+      213: 754825173112325421
+    second: Jackpot_86
+  - first:
+      213: -2464912084542344110
+    second: Jackpot_87
+  - first:
+      213: -5302259924838267121
+    second: Jackpot_88
+  - first:
+      213: -8663825503519248934
+    second: Jackpot_89
+  - first:
+      213: -6544007026577502154
+    second: Jackpot_90
+  - first:
+      213: 4180542132688166958
+    second: Jackpot_91
+  - first:
+      213: -1886677221276345677
+    second: Jackpot_92
+  - first:
+      213: 4198481902766164393
+    second: Jackpot_93
+  - first:
+      213: -7872819806432666201
+    second: Jackpot_94
+  - first:
+      213: -7643458008944026117
+    second: Jackpot_95
+  - first:
+      213: 928842248338453543
+    second: Jackpot_96
+  - first:
+      213: 6089221032667456401
+    second: Jackpot_97
+  - first:
+      213: 2674188716690630004
+    second: Jackpot_98
+  - first:
+      213: 6832030842393006886
+    second: Jackpot_99
+  - first:
+      213: 8668312821219066715
+    second: Jackpot_100
+  - first:
+      213: -933816899010721957
+    second: Jackpot_101
+  - first:
+      213: 5399494305694499775
+    second: Jackpot_102
+  - first:
+      213: 1536528403700774254
+    second: Jackpot_103
+  - first:
+      213: -2718976434714625726
+    second: Jackpot_104
+  - first:
+      213: 5431024108547381240
+    second: Jackpot_105
+  - first:
+      213: 2314624050514844108
+    second: Jackpot_106
+  - first:
+      213: -2211744954420950599
+    second: Jackpot_107
+  - first:
+      213: 3247203710641189632
+    second: Jackpot_108
+  - first:
+      213: 5377613492784090603
+    second: Jackpot_109
+  - first:
+      213: -4597122119542343365
+    second: Jackpot_110
+  - first:
+      213: -8696016206701528357
+    second: Jackpot_111
+  - first:
+      213: 8061545553297240633
+    second: Jackpot_112
+  - first:
+      213: -7533934669150169683
+    second: Jackpot_113
+  - first:
+      213: -5595374645705390032
+    second: Jackpot_114
+  - first:
+      213: -501808516527365135
+    second: Jackpot_115
+  - first:
+      213: -2218551737105312713
+    second: Jackpot_116
+  - first:
+      213: 4807697974032955491
+    second: Jackpot_117
+  - first:
+      213: -203470503511781684
+    second: Jackpot_118
+  - first:
+      213: 8842994033237021324
+    second: Jackpot_119
+  - first:
+      213: 8767703685311766325
+    second: Jackpot_120
+  - first:
+      213: 3014156703901880742
+    second: Jackpot_121
+  - first:
+      213: 2197282822795659020
+    second: Jackpot_122
+  - first:
+      213: 8091757779817360505
+    second: Jackpot_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jackpot_0
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1799
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c39151b7f507bfd0800000000000000
+      internalID: -2326384121123597368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_1
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1745
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ace5ed2cab9f10800000000000000
+      internalID: 2277603349696915889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_2
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1757
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a1d379096953f90800000000000000
+      internalID: -6974502900156523976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_3
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1720
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfc14b3f23c4e1a0800000000000000
+      internalID: -6781080531288076330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_4
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1699
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0160d70f709e71720800000000000000
+      internalID: 2816976312252302864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_5
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1697
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80543c743ce6f8cf0800000000000000
+      internalID: -247857669480430328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_6
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1700
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc63cd9e78c66340800000000000000
+      internalID: 4856789694303923415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_7
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1682
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa25e89a61cdb180800000000000000
+      internalID: -9097903008642684174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_8
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 1684
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01a8ce5236b7d4a0800000000000000
+      internalID: -6568581204041752309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_9
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1668
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfac00a72738cbd80800000000000000
+      internalID: -8233561491043726596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_10
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1652
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a47aad8f676d5c60800000000000000
+      internalID: 7808511057746097320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_11
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1620
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cc4be37aeca7160800000000000000
+      internalID: 7024153786544606300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_12
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1626
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af5b23a5de8ffb50800000000000000
+      internalID: 6629174224729366435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_13
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 1633
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f247f7fd2dd4a50800000000000000
+      internalID: 6507088893978095494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_14
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1629
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c79b5b483cb3aa0800000000000000
+      internalID: -6180131088883942321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_15
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1614
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2af9cf61f1b0550800000000000000
+      internalID: 6128025901555753697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_16
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1612
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710ba9c98f340c9a0800000000000000
+      internalID: -6214892750712950761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_17
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1624
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9febfdce56e9b5770800000000000000
+      internalID: 8600642073997065977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1609
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43cfa69f35ca31b0800000000000000
+      internalID: -5676007503445376180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_19
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1609
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d501ac83825267550800000000000000
+      internalID: 6158150395157418077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_20
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1603
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02f5a033a53b9d00800000000000000
+      internalID: 980436318895337995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_21
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1587
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f4fd44ab3bab2c0800000000000000
+      internalID: -4415018872082575458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_22
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1590
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c08b1a0795919440800000000000000
+      internalID: 4940894742144319685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_23
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1591
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2be2e1f2b17f6830800000000000000
+      internalID: 4066594001915145007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_24
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1592
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5574597c11a8f40800000000000000
+      internalID: 5731413024683021811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_25
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1592
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9290910e0aaa770800000000000000
+      internalID: 8622881320907385314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_26
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1590
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90714d45ae087b4b0800000000000000
+      internalID: -5424725482210584823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_27
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1585
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b48b4178cae7680800000000000000
+      internalID: -8755370929393480883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_28
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1586
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a8269463b7a93b0800000000000000
+      internalID: -5504952121417364851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_29
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1584
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0047d9f8f9e6b00e0800000000000000
+      internalID: -2302625152881560576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_30
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1571
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d7360a5afb97c30800000000000000
+      internalID: 4357724832539049236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_31
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1571
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6b77fd3dfffb7b0800000000000000
+      internalID: -5206161358764656917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_32
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1561
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67114dfeedfbca40800000000000000
+      internalID: 5389680581971875695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_33
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1581
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2114963a63d504450800000000000000
+      internalID: 6070954786946629906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_34
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1573
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb4f47fc5e2b4000800000000000000
+      internalID: 21161600074337272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_35
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1568
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330c2b8bb95e6eec0800000000000000
+      internalID: -3537888000271531981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_36
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1575
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610a5641010464d10800000000000000
+      internalID: 2109443913275514902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_37
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 326
+        width: 1869
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af378207be3df25d0800000000000000
+      internalID: -3085014211573025798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_38
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1570
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8808e9ac009e44c0800000000000000
+      internalID: -4301342210027681652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_39
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1568
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4e53df7fa1f6ab0800000000000000
+      internalID: -5012758207832660785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_40
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1563
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02220b544e3b9b50800000000000000
+      internalID: 6600938142147158538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_41
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1561
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c413df9eeaf271a0800000000000000
+      internalID: -6813107383467567933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_42
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1564
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cfc6a8ae488c550800000000000000
+      internalID: 6181336631445617691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_43
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1565
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177bbe260c711840800000000000000
+      internalID: 5193068211330578205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_44
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 1313
+        width: 246
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7664bd3a420b6ed60800000000000000
+      internalID: 7919210666191963751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 113
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4210cfae278efc0800000000000000
+      internalID: -3465393559685749578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_46
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 280
+        width: 196
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc22ef767def00400800000000000000
+      internalID: 288510577267843791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_47
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 307
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d877104d9cf2100800000000000000
+      internalID: 85508830338190730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_48
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 318
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d67949c23da54200800000000000000
+      internalID: 163727395105896149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_49
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 308
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff86e9038d0ed0710800000000000000
+      internalID: 1661231056702826751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_50
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 321
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da601f000d43f3cf0800000000000000
+      internalID: -270439384645302611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_51
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 321
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebc00fda45950360800000000000000
+      internalID: 7135273333439908842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_52
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 319
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446e0f024bb4fd750800000000000000
+      internalID: 6331862838125061700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_53
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 317
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55061b8267189bc10800000000000000
+      internalID: 2069827848242290773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_54
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 302
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dfbf98676b91790800000000000000
+      internalID: -7558809879327277726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_55
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 314
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73428a9a103673d0800000000000000
+      internalID: -3209324793635388546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_56
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 321
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8302a6312a2ac6ac0800000000000000
+      internalID: -3860531963569233864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_57
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 317
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf19bf42923514f0800000000000000
+      internalID: -858724549960065075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_58
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 309
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700a33137e3035db0800000000000000
+      internalID: -4804492085976391673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_59
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 299
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7c56e15c6eaf1e0800000000000000
+      internalID: -2163162936705169434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_60
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 298
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2199b8f4d52cbbe0800000000000000
+      internalID: -1460250582538677970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_61
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 304
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eded3b18c0fc6b3b0800000000000000
+      internalID: -5496978642536505634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_62
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 307
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16ec4e0a466adb30800000000000000
+      internalID: 4312872061414204955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_63
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e79c328af468060800000000000000
+      internalID: 6955334258093817487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_64
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 298
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315b9d323e6412c20800000000000000
+      internalID: 3179900753273271571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_65
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 299
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa34e5c291040c10800000000000000
+      internalID: 2018740262865746606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_66
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 304
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e68171fcf1546250800000000000000
+      internalID: 5936960355605513954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_67
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 282
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a058a8f23d4fb40800000000000000
+      internalID: 5473231648302893582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_68
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 298
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9252782c7bd80f1b0800000000000000
+      internalID: -5624840114203581143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_69
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 282
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739b91541cc3ce070800000000000000
+      internalID: 8136945427537312055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_70
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 278
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a62d67823518b5c0800000000000000
+      internalID: -4199583345758361946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_71
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 286
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9763e8609fded30800000000000000
+      internalID: 4462496612345084395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_72
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 285
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f390c2d8690d60c20800000000000000
+      internalID: 3172452332561238335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_73
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 283
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed7e905d4f8b4070800000000000000
+      internalID: 8091718717729045995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_74
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 282
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b9763fbbb41c230800000000000000
+      internalID: 3657287643016174336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_75
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 277
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dc470af223558f0800000000000000
+      internalID: -552480199146156776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_76
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 285
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13113b6d1ba862580800000000000000
+      internalID: -8852235521134227151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_77
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 280
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96bdfc591a98e890800000000000000
+      internalID: -7428518151622642018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_78
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 258
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b7287ce6e0e7540800000000000000
+      internalID: 5007455704638978874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_79
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 264
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec40122391228550800000000000000
+      internalID: 6161524156011662562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_80
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 251
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3140dc87684540790800000000000000
+      internalID: -7564828537546537965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_81
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 226
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb36e2f8c014fc30800000000000000
+      internalID: 4392153991847754729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_82
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 210
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2817bc6083cbdd30800000000000000
+      internalID: 4457371212560406573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_83
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 211
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb9c81a825bc7000800000000000000
+      internalID: 35102083225787378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_84
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 206
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e9f757bf0b2f280800000000000000
+      internalID: -9010945310360363419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_85
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 190
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af300c22316f8d6f0800000000000000
+      internalID: -659506783361956870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_86
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 193
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2502e6ee7da97a00800000000000000
+      internalID: 754825173112325421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_87
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 198
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254394ec48fdacdd0800000000000000
+      internalID: -2464912084542344110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_88
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 194
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c931e0b69a66b0800000000000000
+      internalID: -5302259924838267121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_89
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 189
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adde3c28b98e3c780800000000000000
+      internalID: -8663825503519248934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_90
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 177
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630103de7440f25a0800000000000000
+      internalID: -6544007026577502154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_91
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 174
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20ae639be4440a30800000000000000
+      internalID: 4180542132688166958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_92
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 170
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba9004301d21d5e0800000000000000
+      internalID: -1886677221276345677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_93
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 174
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9884acb01044a30800000000000000
+      internalID: 4198481902766164393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_94
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 167
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7addbe819102eb290800000000000000
+      internalID: -7872819806432666201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_95
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 173
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdd649007bfce590800000000000000
+      internalID: -7643458008944026117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_96
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 157
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724b6988a19e3ec00800000000000000
+      internalID: 928842248338453543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_97
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 151
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1932bf26442418450800000000000000
+      internalID: 6089221032667456401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_98
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 152
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475e3b82870ac1520800000000000000
+      internalID: 2674188716690630004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_99
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 148
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623195f7adf30de50800000000000000
+      internalID: 6832030842393006886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_100
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 152
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b530abe85980c4870800000000000000
+      internalID: 8668312821219066715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_101
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 134
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5785395a7a6a03f0800000000000000
+      internalID: -933816899010721957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_102
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 123
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb34aa9967bdeea40800000000000000
+      internalID: 5399494305694499775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_103
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 127
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65f1e93178d25510800000000000000
+      internalID: 1536528403700774254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_104
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 131
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2493d20a651444ad0800000000000000
+      internalID: -2718976434714625726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_105
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 132
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f79c84e6afde5b40800000000000000
+      internalID: 5431024108547381240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_106
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 120
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9538f7f423f1020800000000000000
+      internalID: 2314624050514844108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_107
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b90af9aead4e41e0800000000000000
+      internalID: -2211744954420950599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_108
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 109
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00339160292601d20800000000000000
+      internalID: 3247203710641189632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_109
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 120
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4eb8dafe11aa40800000000000000
+      internalID: 5377613492784090603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_110
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 93
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b397693f9cdb330c0800000000000000
+      internalID: -4597122119542343365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_111
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 103
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaf38e555b815780800000000000000
+      internalID: -8696016206701528357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_112
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 77
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93279e408fc50ef60800000000000000
+      internalID: 8061545553297240633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_113
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 81
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5dd4cb556127790800000000000000
+      internalID: -7533934669150169683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_114
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 71
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038c081c76c3952b0800000000000000
+      internalID: -5595374645705390032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_115
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 73
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ee1b10d73909f0800000000000000
+      internalID: -501808516527365135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_116
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 85
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734130213fe1631e0800000000000000
+      internalID: -2218551737105312713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_117
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 60
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3687999c5df58b240800000000000000
+      internalID: 4807697974032955491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_118
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce09e3b7a02d2df0800000000000000
+      internalID: -203470503511781684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_119
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 41
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82ddf59830a8ba70800000000000000
+      internalID: 8842994033237021324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_120
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 43
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f14ea6c042da970800000000000000
+      internalID: 8767703685311766325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_121
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 29
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a11f617d8f64d920800000000000000
+      internalID: 3014156703901880742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_122
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 26
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c078dcbe5115e7e10800000000000000
+      internalID: 2197282822795659020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jackpot_123
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c648a24d2bb4070800000000000000
+      internalID: 8091757779817360505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jackpot_0: -2326384121123597368
+      Jackpot_1: 2277603349696915889
+      Jackpot_10: 7808511057746097320
+      Jackpot_100: 8668312821219066715
+      Jackpot_101: -933816899010721957
+      Jackpot_102: 5399494305694499775
+      Jackpot_103: 1536528403700774254
+      Jackpot_104: -2718976434714625726
+      Jackpot_105: 5431024108547381240
+      Jackpot_106: 2314624050514844108
+      Jackpot_107: -2211744954420950599
+      Jackpot_108: 3247203710641189632
+      Jackpot_109: 5377613492784090603
+      Jackpot_11: 7024153786544606300
+      Jackpot_110: -4597122119542343365
+      Jackpot_111: -8696016206701528357
+      Jackpot_112: 8061545553297240633
+      Jackpot_113: -7533934669150169683
+      Jackpot_114: -5595374645705390032
+      Jackpot_115: -501808516527365135
+      Jackpot_116: -2218551737105312713
+      Jackpot_117: 4807697974032955491
+      Jackpot_118: -203470503511781684
+      Jackpot_119: 8842994033237021324
+      Jackpot_12: 6629174224729366435
+      Jackpot_120: 8767703685311766325
+      Jackpot_121: 3014156703901880742
+      Jackpot_122: 2197282822795659020
+      Jackpot_123: 8091757779817360505
+      Jackpot_13: 6507088893978095494
+      Jackpot_14: -6180131088883942321
+      Jackpot_15: 6128025901555753697
+      Jackpot_16: -6214892750712950761
+      Jackpot_17: 8600642073997065977
+      Jackpot_18: -5676007503445376180
+      Jackpot_19: 6158150395157418077
+      Jackpot_2: -6974502900156523976
+      Jackpot_20: 980436318895337995
+      Jackpot_21: -4415018872082575458
+      Jackpot_22: 4940894742144319685
+      Jackpot_23: 4066594001915145007
+      Jackpot_24: 5731413024683021811
+      Jackpot_25: 8622881320907385314
+      Jackpot_26: -5424725482210584823
+      Jackpot_27: -8755370929393480883
+      Jackpot_28: -5504952121417364851
+      Jackpot_29: -2302625152881560576
+      Jackpot_3: -6781080531288076330
+      Jackpot_30: 4357724832539049236
+      Jackpot_31: -5206161358764656917
+      Jackpot_32: 5389680581971875695
+      Jackpot_33: 6070954786946629906
+      Jackpot_34: 21161600074337272
+      Jackpot_35: -3537888000271531981
+      Jackpot_36: 2109443913275514902
+      Jackpot_37: -3085014211573025798
+      Jackpot_38: -4301342210027681652
+      Jackpot_39: -5012758207832660785
+      Jackpot_4: 2816976312252302864
+      Jackpot_40: 6600938142147158538
+      Jackpot_41: -6813107383467567933
+      Jackpot_42: 6181336631445617691
+      Jackpot_43: 5193068211330578205
+      Jackpot_44: 7919210666191963751
+      Jackpot_45: -3465393559685749578
+      Jackpot_46: 288510577267843791
+      Jackpot_47: 85508830338190730
+      Jackpot_48: 163727395105896149
+      Jackpot_49: 1661231056702826751
+      Jackpot_5: -247857669480430328
+      Jackpot_50: -270439384645302611
+      Jackpot_51: 7135273333439908842
+      Jackpot_52: 6331862838125061700
+      Jackpot_53: 2069827848242290773
+      Jackpot_54: -7558809879327277726
+      Jackpot_55: -3209324793635388546
+      Jackpot_56: -3860531963569233864
+      Jackpot_57: -858724549960065075
+      Jackpot_58: -4804492085976391673
+      Jackpot_59: -2163162936705169434
+      Jackpot_6: 4856789694303923415
+      Jackpot_60: -1460250582538677970
+      Jackpot_61: -5496978642536505634
+      Jackpot_62: 4312872061414204955
+      Jackpot_63: 6955334258093817487
+      Jackpot_64: 3179900753273271571
+      Jackpot_65: 2018740262865746606
+      Jackpot_66: 5936960355605513954
+      Jackpot_67: 5473231648302893582
+      Jackpot_68: -5624840114203581143
+      Jackpot_69: 8136945427537312055
+      Jackpot_7: -9097903008642684174
+      Jackpot_70: -4199583345758361946
+      Jackpot_71: 4462496612345084395
+      Jackpot_72: 3172452332561238335
+      Jackpot_73: 8091718717729045995
+      Jackpot_74: 3657287643016174336
+      Jackpot_75: -552480199146156776
+      Jackpot_76: -8852235521134227151
+      Jackpot_77: -7428518151622642018
+      Jackpot_78: 5007455704638978874
+      Jackpot_79: 6161524156011662562
+      Jackpot_8: -6568581204041752309
+      Jackpot_80: -7564828537546537965
+      Jackpot_81: 4392153991847754729
+      Jackpot_82: 4457371212560406573
+      Jackpot_83: 35102083225787378
+      Jackpot_84: -9010945310360363419
+      Jackpot_85: -659506783361956870
+      Jackpot_86: 754825173112325421
+      Jackpot_87: -2464912084542344110
+      Jackpot_88: -5302259924838267121
+      Jackpot_89: -8663825503519248934
+      Jackpot_9: -8233561491043726596
+      Jackpot_90: -6544007026577502154
+      Jackpot_91: 4180542132688166958
+      Jackpot_92: -1886677221276345677
+      Jackpot_93: 4198481902766164393
+      Jackpot_94: -7872819806432666201
+      Jackpot_95: -7643458008944026117
+      Jackpot_96: 928842248338453543
+      Jackpot_97: 6089221032667456401
+      Jackpot_98: 2674188716690630004
+      Jackpot_99: 6832030842393006886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

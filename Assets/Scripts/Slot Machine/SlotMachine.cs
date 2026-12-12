@@ -3,6 +3,13 @@ using System.Collections;
 using Unity.Mathematics;
 using UnityEngine;
 
+[Serializable]
+public struct SlotMatchineWinScreen
+{
+  public SlotItemType slotItemType;
+  public MatchThreePopup matchThreePopup;
+}
+
 public class SlotMachine : MonoBehaviour
 {
   [Header("Attributes")]
@@ -10,6 +17,7 @@ public class SlotMachine : MonoBehaviour
   public float afterSpinTime = 2f;
   public int maxPity = 12;
   public int2 range = new(0, 5);
+  public SlotMatchineWinScreen[] slotMatchineWinScreens;
 
   [Header("Objects")]
   public Slot[] slots;
@@ -79,7 +87,9 @@ public class SlotMachine : MonoBehaviour
 
   private int GetRotateIndex()
   {
-    int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
+    // int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
+    int index = pityIndex != -1 ? 0 : UnityEngine.Random.Range(range.x, range.y);
+
     return index;
   }
 
@@ -104,6 +114,9 @@ public class SlotMachine : MonoBehaviour
     if (slots[0].slotItem.id == slots[1].slotItem.id && slots[1].slotItem.id == slots[2].slotItem.id)
     {
       currentPity = 0;
+
+      PlayWinScreen(slots[0].slotItem.slotItemType);
+
       return slots[0].slotItem;
     }
     else
@@ -111,5 +124,13 @@ public class SlotMachine : MonoBehaviour
       currentPity = Math.Min(currentPity + 1, maxPity);
       return null;
     }
+  }
+
+  private void PlayWinScreen(SlotItemType slotItemType)
+  {
+    SlotMatchineWinScreen? slotMatchineWinScreen = Array.Find(slotMatchineWinScreens, (i) => i.slotItemType == slotItemType); 
+    if (slotMatchineWinScreen == null) return;
+
+    slotMatchineWinScreen.Value.matchThreePopup.Play();
   }
 }
