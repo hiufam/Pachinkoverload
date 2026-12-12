@@ -49,7 +49,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
   slotsTimeGap: 0.5
   afterSpinTime: 3
-  maxPity: 10
+  maxPity: 6
   range:
     x: 0
     y: 5
@@ -57,6 +57,12 @@ MonoBehaviour:
   - slotItemType: 4
     matchThreePopup: {fileID: 0}
   - slotItemType: 2
+    matchThreePopup: {fileID: 0}
+  - slotItemType: 1
+    matchThreePopup: {fileID: 0}
+  - slotItemType: 3
+    matchThreePopup: {fileID: 0}
+  - slotItemType: 0
     matchThreePopup: {fileID: 0}
   slots:
   - {fileID: 4168424887189126069}

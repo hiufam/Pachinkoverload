@@ -76,7 +76,7 @@ public class SlotMachine : MonoBehaviour
   {
     if (ItemsManager.Instance.HasItem(ItemType.MatchThreeChanceIncrease))
     {
-      maxPity = 6;
+      maxPity = 3;
     }
 
     if (ItemsManager.Instance.HasItem(ItemType.GuaranteeFirstMatchThree))
@@ -87,8 +87,7 @@ public class SlotMachine : MonoBehaviour
 
   private int GetRotateIndex()
   {
-    // int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
-    int index = pityIndex != -1 ? 2 : UnityEngine.Random.Range(range.x, range.y);
+    int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
 
     return index;
   }
