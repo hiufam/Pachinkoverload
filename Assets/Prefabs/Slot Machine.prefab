@@ -56,6 +56,8 @@ MonoBehaviour:
   slotMatchineWinScreens:
   - slotItemType: 4
     matchThreePopup: {fileID: 0}
+  - slotItemType: 2
+    matchThreePopup: {fileID: 0}
   slots:
   - {fileID: 4168424887189126069}
   - {fileID: 7070481239729768717}

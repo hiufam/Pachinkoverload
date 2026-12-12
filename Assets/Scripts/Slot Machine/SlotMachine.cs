@@ -88,7 +88,7 @@ public class SlotMachine : MonoBehaviour
   private int GetRotateIndex()
   {
     // int index = pityIndex != -1 ? pityIndex : UnityEngine.Random.Range(range.x, range.y);
-    int index = pityIndex != -1 ? 0 : UnityEngine.Random.Range(range.x, range.y);
+    int index = pityIndex != -1 ? 3 : UnityEngine.Random.Range(range.x, range.y);
 
     return index;
   }
@@ -131,6 +131,9 @@ public class SlotMachine : MonoBehaviour
     SlotMatchineWinScreen? slotMatchineWinScreen = Array.Find(slotMatchineWinScreens, (i) => i.slotItemType == slotItemType); 
     if (slotMatchineWinScreen == null) return;
 
-    slotMatchineWinScreen.Value.matchThreePopup.Play();
+    if (slotMatchineWinScreen.Value.matchThreePopup)
+    {
+      slotMatchineWinScreen.Value.matchThreePopup.Play();
+    }
   }
 }

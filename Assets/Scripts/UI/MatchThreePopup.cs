@@ -15,7 +15,11 @@ public class MatchThreePopup : MonoBehaviour
   public void Play()
   {
     sticker.Open();
-    backgroundAnimator.Play(PlayHash);
+
+    if (backgroundAnimator != null)
+    {
+      backgroundAnimator.Play(PlayHash);
+    }
   
     StartCoroutine(DelayStop(animDuration, Stop));
   }
@@ -23,7 +27,11 @@ public class MatchThreePopup : MonoBehaviour
   private void Stop()
   {
     sticker.Close();
-    backgroundAnimator.Play(DefaultHash);
+
+    if (backgroundAnimator != null)
+    {
+      backgroundAnimator.Play(DefaultHash);
+    }
   }
 
   private IEnumerator DelayStop(float time, Action action)
