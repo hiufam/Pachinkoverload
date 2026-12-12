@@ -126,13 +126,20 @@ public class SlotMachine : MonoBehaviour
   }
 
   private void PlayWinScreen(SlotItemType slotItemType)
-  {
-    SlotMatchineWinScreen? slotMatchineWinScreen = Array.Find(slotMatchineWinScreens, (i) => i.slotItemType == slotItemType); 
-    if (slotMatchineWinScreen == null) return;
-
-    if (slotMatchineWinScreen.Value.matchThreePopup)
+  {    
+    foreach (var item in slotMatchineWinScreens)
     {
-      slotMatchineWinScreen.Value.matchThreePopup.Play();
+      if (item.matchThreePopup == null) continue;
+
+      if (item.slotItemType != slotItemType)
+      {
+        item.matchThreePopup.gameObject.SetActive(false);
+      }
+      else
+      {
+        item.matchThreePopup.gameObject.SetActive(true);
+        item.matchThreePopup.Play();
+      }      
     }
   }
 }

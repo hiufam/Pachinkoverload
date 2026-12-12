@@ -40,6 +40,11 @@ public class Hopper : MonoBehaviour
 
     QuotaManager.Instance.AddPoint(ball.point);
 
+    ScorePoint scorePoint = ScorePointPool.Instance.pool.Get();
+
+    scorePoint.transform.position = transform.position;
+    scorePoint.SetTarget(ContractManager.Instance.collector);
+
     if (dispenseGoldBall)
     {
       DispenseGoldBall();

@@ -834,6 +834,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 187459096}
   m_CullTransparentMesh: 1
+--- !u!1 &221939531
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 221939532}
+  - component: {fileID: 221939533}
+  m_Layer: 0
+  m_Name: Points Pool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &221939532
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221939531}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &221939533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221939531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2422b5cb059f62041b24d29b8b467fb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScorePointPool
+  scorePointPrefab: {fileID: 6559020148322539889, guid: 1394553218616594e97a8cc2fa2aee5a, type: 3}
+  instances: []
+  maxSize: 999
 --- !u!224 &234409677 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8582418833265284718, guid: 7301fecd667d8024cb5f8f00c29e1a73, type: 3}
@@ -1227,6 +1274,7 @@ MonoBehaviour:
   completedQuotas: 0
   nextQuotaIndex: 0
   ballsDispenser: {fileID: 830031263}
+  collector: {fileID: 1579432172}
   contractUI: {fileID: 1473516296064435670}
   failContractUI: {fileID: 1909660118}
   confirmButtonUI: {fileID: 7648089788409680700}
@@ -4826,6 +4874,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 405524711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1579432172 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1883872070718562191, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+  m_PrefabInstance: {fileID: 591720478503916354}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1641027892
 GameObject:
   m_ObjectHideFlags: 0
@@ -5570,6 +5623,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2b11b58423cbabe4bb28e604b0d1539f, type: 3}
+--- !u!1001 &591720478503916354
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1883872070718562191, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_Name
+      value: Piggy Bank
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8092734526773588132, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1cc4413d3d32d504a8e1af25da4d2155, type: 3}
 --- !u!1001 &938248713240771608
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5581,6 +5691,10 @@ PrefabInstance:
     - target: {fileID: 488450806023865768, guid: 9b77aea0948b2874fb154bbef25bfde7, type: 3}
       propertyPath: m_Name
       value: Normal Ball
+      objectReference: {fileID: 0}
+    - target: {fileID: 488450806023865768, guid: 9b77aea0948b2874fb154bbef25bfde7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2904114733155814363, guid: 9b77aea0948b2874fb154bbef25bfde7, type: 3}
       propertyPath: m_Pivot.x
@@ -6020,6 +6134,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gold Ball
       objectReference: {fileID: 0}
+    - target: {fileID: 4964176462979562587, guid: bbbfe2bb4360f4a4ca0874aef9314d78, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5861934581491637212, guid: bbbfe2bb4360f4a4ca0874aef9314d78, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -6173,6 +6291,10 @@ PrefabInstance:
     - target: {fileID: 7632285885794173489, guid: 25cb8ec619c6864449c915fd4f76eddf, type: 3}
       propertyPath: m_Name
       value: Extra Time
+      objectReference: {fileID: 0}
+    - target: {fileID: 7632285885794173489, guid: 25cb8ec619c6864449c915fd4f76eddf, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8622918006589696261, guid: 25cb8ec619c6864449c915fd4f76eddf, type: 3}
       propertyPath: m_Pivot.x
@@ -6858,6 +6980,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Multiply Score
       objectReference: {fileID: 0}
+    - target: {fileID: 6666845482291628319, guid: 18f8b38af13c59045bcf02fe8f5f1e5c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7029,22 +7155,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5750599815922807625, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
-      propertyPath: slotMatchineWinScreens.Array.size
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
-      propertyPath: slotMatchineWinScreens.Array.data[2].slotItemType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
-      propertyPath: slotMatchineWinScreens.Array.data[3].slotItemType
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
-      propertyPath: slotMatchineWinScreens.Array.data[4].slotItemType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
@@ -7276,6 +7386,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Jackpot
       objectReference: {fileID: 0}
+    - target: {fileID: 8509481416302994195, guid: 98668f0085155e64c90a381b68c16547, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7417,6 +7531,7 @@ SceneRoots:
   - {fileID: 1777224514}
   - {fileID: 83724812}
   - {fileID: 283330352}
+  - {fileID: 221939532}
   - {fileID: 384311756}
   - {fileID: 1214724960}
   - {fileID: 345644420}
@@ -7446,3 +7561,4 @@ SceneRoots:
   - {fileID: 1982535590869688035}
   - {fileID: 7623702651287549807}
   - {fileID: 3324094997734338207}
+  - {fileID: 591720478503916354}

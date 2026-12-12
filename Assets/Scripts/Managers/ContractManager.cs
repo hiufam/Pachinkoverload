@@ -16,6 +16,7 @@ public class ContractManager : MonoBehaviour
 
   [Header("Objects")]
   public BallsDispenser ballsDispenser;
+  public GameObject collector;
 
   [Header("UI")]
   public ContractUI contractUI;

@@ -79,6 +79,10 @@ public class Ball : MonoBehaviour
     if (QuotaManager.Instance.isOver) return;
 
     QuotaManager.Instance.AddPoint(ball.point);
+    ScorePoint scorePoint = ScorePointPool.Instance.pool.Get();
+
+    scorePoint.transform.position = transform.position;
+    scorePoint.SetTarget(ContractManager.Instance.collector);
 
     if (ball.isActiveAndEnabled)
     {
