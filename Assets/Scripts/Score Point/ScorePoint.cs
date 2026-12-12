@@ -59,7 +59,7 @@ public class ScorePoint : MonoBehaviour
   public void PlayScoreSound()
   {
     currentScorePitch = Mathf.Max(1f, (currentScorePitch + scorePitchStep) % maxScorePitch);
-    // SoundFXManager.instance.PlaySoundFXClip(scoreSound, transform, 0.6f, pitch: currentScorePitch);
+    SoundFXManager.Instance.PlaySoundFXClip(scoreSound, transform, 0.6f, pitch: currentScorePitch);
   }
 
   public void Move()

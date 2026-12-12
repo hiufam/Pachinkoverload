@@ -14,6 +14,9 @@ public class Pin : MonoBehaviour
   public Color impactColor;
   public Color defaultColor;
 
+  [Header("SFX")]
+  public AudioClip dingSound;
+
   [Header("Objects")]
   public SpriteRenderer sprite;
 
@@ -93,6 +96,9 @@ public class Pin : MonoBehaviour
   private IEnumerator Flicker(Color endColor, float time = 0.1f)
   {
     sprite.color = impactColor;
+
+    SoundFXManager.Instance.PlaySoundFXClip(dingSound, transform, 0.4f, pitch: new(1f, 1.2f));
+
     yield return new WaitForSeconds(time);
     sprite.color = endColor;
 

@@ -14,6 +14,7 @@ public class ScorePointCollector : MonoBehaviour
   {
     if (collision.gameObject.TryGetComponent(out ScorePoint scorePoint))
     {
+      scorePoint.PlayScoreSound();
       ScorePointPool.Instance.pool.Release(scorePoint);
       Pop();
     }

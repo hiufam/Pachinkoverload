@@ -11,6 +11,9 @@ public class Bouncer : MonoBehaviour
   public int hitCount = 10;
   public int2 hitCountRange = new(10, 50);
 
+  [Header("SFX")]
+  public AudioClip dingSound;
+
   [Header("Objects")]
   public TextMeshPro hitDiplay;
 
@@ -47,6 +50,8 @@ public class Bouncer : MonoBehaviour
       QuotaManager.Instance.AddPoint(2);
 
       SetHitCountText();
+
+      SoundFXManager.Instance.PlaySoundFXClip(dingSound, transform, 0.4f, pitch: new(1f, 1.1f));
     }
 
     if (hitCount <= 0 && !isRestocking)

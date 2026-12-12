@@ -3743,7 +3743,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c90fe5062dedae74ba094ba6dd3fcc9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundFXManager
-  maxDuplicatedSoundClips: 7
+  maxDuplicatedSoundClips: 10
   audibleRadius: 25
   soundFXObject: {fileID: 624239554123303084, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
   soundPrefab: {fileID: 2117062312794768273, guid: fd2394ff1dbd98548814ac402733c83f, type: 3}
@@ -9255,6 +9255,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
+      propertyPath: rollingSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 5b10d049978a3b74289ab5a8436bdcd1, type: 3}
     - target: {fileID: 6084913252667913149, guid: b99a5597ca2ea9f4aa60b79fb55867d1, type: 3}
       propertyPath: slotMatchineWinScreens.Array.data[0].matchThreePopup
       value: 

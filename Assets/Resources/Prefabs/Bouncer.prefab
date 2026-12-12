@@ -449,5 +449,6 @@ MonoBehaviour:
   hitCountRange:
     x: 10
     y: 50
+  dingSound: {fileID: 8300000, guid: 9ce5f65f59063ee47989adfb05b26fc6, type: 3}
   hitDiplay: {fileID: 9097387477196594601}
   isRestocking: 0

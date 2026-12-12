@@ -22,6 +22,9 @@ public class SlotMachine : MonoBehaviour
   [Header("Objects")]
   public Slot[] slots;
 
+  [Header("SFX")]
+  public AudioClip rollingSound;
+
   [Header("Debug")]
   public int currentPity = 0;
   public int pityIndex = 0;
@@ -48,6 +51,8 @@ public class SlotMachine : MonoBehaviour
 
   private IEnumerator Rotate()
   {
+    SoundFXManager.Instance.PlaySoundFXClip(rollingSound, transform, 0.5f, pitch: 1f);
+
     float elapsedTime = 0f;
     float totalTime = slotsTimeGap * slots.Length;
     int index = 0;

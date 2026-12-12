@@ -178,4 +178,5 @@ MonoBehaviour:
   startRewardColor: {r: 0.9817941, g: 0, b: 1, a: 1}
   impactColor: {r: 1, g: 0, b: 0, a: 1}
   defaultColor: {r: 0.94117653, g: 0.94117653, b: 0.57254905, a: 1}
+  dingSound: {fileID: 8300000, guid: cc355f3862e64fa43a1c9037a9082bd2, type: 3}
   sprite: {fileID: 5212755012249540242}

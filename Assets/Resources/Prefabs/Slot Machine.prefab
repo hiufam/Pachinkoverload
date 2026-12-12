@@ -68,6 +68,7 @@ MonoBehaviour:
   - {fileID: 4168424887189126069}
   - {fileID: 7070481239729768717}
   - {fileID: 7637523035568791205}
+  rollingSound: {fileID: 8300000, guid: d268d8c09cab835488ab487f63e1f488, type: 3}
   currentPity: 0
   pityIndex: 0
 --- !u!1001 &556626690957598840
