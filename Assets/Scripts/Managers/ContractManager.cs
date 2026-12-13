@@ -21,6 +21,7 @@ public class ContractManager : MonoBehaviour
   [Header("UI")]
   public ContractUI contractUI;
   public FailContractUI failContractUI;
+  public SuccessContractUI successContractUI;
   public ButtonUI confirmButtonUI;
   public ButtonUI retryButtonUI;
   public StickerUI completeQuotaStickerUI;
@@ -89,6 +90,16 @@ public class ContractManager : MonoBehaviour
     nextQuotaIndex = Math.Min(nextQuotaIndex + 1, quotas.Length - 1);
     completedQuotas += 1;
 
+    SoundFXManager.Instance.PlaySoundFXClip(successSound, transform, 0.25f, pitch: 1f);
+
+    if (completedQuotas >= quotas.Length)
+    {
+      successContractUI.Open();
+      retryButtonUI.Open();
+
+      return;
+    }
+
     completeQuotaStickerUI.Open();
 
     GameManager.Instance.EndRound();
@@ -101,8 +112,6 @@ public class ContractManager : MonoBehaviour
     // ShowContract();
 
     OnQuotaCompleted?.Invoke();
-
-    SoundFXManager.Instance.PlaySoundFXClip(successSound, transform, 0.25f, pitch: 1f);
   }
 
   private void CompleteContract()
