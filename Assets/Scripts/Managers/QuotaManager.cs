@@ -35,6 +35,13 @@ public class QuotaManager : MonoBehaviour
 
   public bool IsQuotaCompleted()
   {
+    if (
+      (ContractManager.Instance.usedTime >= ContractManager.Instance.remainingTime) && 
+      (ContractManager.Instance.completedQuotas < ContractManager.Instance.quotas.Length))
+    {
+      return false;
+    }
+
     return point >= quota;
   }
 
