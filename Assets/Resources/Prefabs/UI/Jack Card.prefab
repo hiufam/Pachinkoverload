@@ -56,7 +56,7 @@ MonoBehaviour:
   title: {fileID: 4854254723769893324}
   description: {fileID: 3784949503962734866}
   outline: {fileID: 6623835600227115878}
-  outlineSound: {fileID: 8300000, guid: de8800f54578b864b8910173671ca12d, type: 3}
+  outlineSound: {fileID: 8300000, guid: eda0915aea22fdf499806c5f59ae4890, type: 3}
   selectSound: {fileID: 8300000, guid: fb75fd7029357fb4696e86d1c0e1df9a, type: 3}
   objectAnimator: {fileID: 3320076567930273682}
   wrapperAnimator: {fileID: 0}
