@@ -213,7 +213,7 @@ public class ItemsManager : MonoBehaviour
     if (availableItems.Length == 0) return pickableItems;
 
     List<int> indices = new();
-    for (int i = 0; i < count; i++)
+    for (int i = 0; i < availableItems.Length; i++)
     {
       indices.Add(i % availableItems.Length);
     }

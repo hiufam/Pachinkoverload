@@ -40,6 +40,11 @@ public class BallsDispenser : MonoBehaviour
     this.angle = angle;
   }
 
+  public void OnChangeForce(float value)
+  {
+    force = value;
+  }
+
   public void Activate()
   {
     if (dispenseCoroutine == null)
