@@ -373,6 +373,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 204e11b8d9aad614fa516001adb79b23, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MatchThreePopup
+  matchThreeSound: {fileID: 8300000, guid: 77531305ef9a7ec40995d32e9e851d52, type: 3}
   animDuration: 2
   sticker: {fileID: 1150557749667892792}
   backgroundAnimator: {fileID: 7128085811619902642}
