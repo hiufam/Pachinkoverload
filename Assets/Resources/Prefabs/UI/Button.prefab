@@ -157,6 +157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 033bce6b950567e429cd05c9633a9a8f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonUI
+  clickSound: {fileID: 8300000, guid: cf5ba6906ef946f40adb5746d1aa382a, type: 3}
   button: {fileID: 4518439613581041542}
 --- !u!1 &2640134242308231315
 GameObject:

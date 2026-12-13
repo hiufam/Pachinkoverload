@@ -51,7 +51,7 @@ public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
 
     // wrapperAnimator.Play(ShakeHash);
 
-    // SoundFXManager.Instance.PlaySoundFXClip(outlineSound, transform, 0.1f, pitch: new(1f, 1.2f));
+    SoundFXManager.Instance.PlaySoundFXClip(outlineSound, transform, 0.1f, pitch: new(1f, 1.2f));
   }
 
   private void ShowOutlineOnSelect(List<int> selectedIndices)
@@ -95,7 +95,7 @@ public class Card : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, I
     {
       transform.localScale = new Vector3(3.1f, 3.1f, 3.1f);
 
-      // SoundFXManager.Instance.PlaySoundFXClip(selectSound, transform, 1f, pitch: new(1f, 1.2f));
+      SoundFXManager.Instance.PlaySoundFXClip(selectSound, transform, 1f, pitch: new(1f, 1.2f));
     }
   }
 

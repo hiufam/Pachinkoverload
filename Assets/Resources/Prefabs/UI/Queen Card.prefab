@@ -131,8 +131,8 @@ MonoBehaviour:
   title: {fileID: 4854254723769893324}
   description: {fileID: 3784949503962734866}
   outline: {fileID: 1052088251786765284}
-  outlineSound: {fileID: 0}
-  selectSound: {fileID: 0}
+  outlineSound: {fileID: 8300000, guid: de8800f54578b864b8910173671ca12d, type: 3}
+  selectSound: {fileID: 8300000, guid: fb75fd7029357fb4696e86d1c0e1df9a, type: 3}
   objectAnimator: {fileID: 3816621370622018434}
   wrapperAnimator: {fileID: 0}
   index: 0

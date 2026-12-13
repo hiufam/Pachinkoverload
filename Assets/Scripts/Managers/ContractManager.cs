@@ -25,6 +25,10 @@ public class ContractManager : MonoBehaviour
   public ButtonUI retryButtonUI;
   public StickerUI completeQuotaStickerUI;
 
+  [Header("SFX")]
+  public AudioClip successSound;
+  public AudioClip failSound;
+
   public static ContractManager Instance;
 
   public Action OnQuotaCompleted;
@@ -73,6 +77,8 @@ public class ContractManager : MonoBehaviour
     retryButtonUI.Open();
 
     OnQuotaFailed?.Invoke();
+
+    SoundFXManager.Instance.PlaySoundFXClip(failSound, transform, 0.25f, pitch: 1f);
   }
 
   private void CompleteQuota()
@@ -95,6 +101,8 @@ public class ContractManager : MonoBehaviour
     // ShowContract();
 
     OnQuotaCompleted?.Invoke();
+
+    SoundFXManager.Instance.PlaySoundFXClip(successSound, transform, 0.25f, pitch: 1f);
   }
 
   private void CompleteContract()
