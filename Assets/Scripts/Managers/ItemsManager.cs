@@ -179,12 +179,12 @@ public class ItemsManager : MonoBehaviour
 
   private void ShowTitle()
   {
-    // title.SetActive(true);
+    title.SetActive(true);
   }
 
   private void HideTitle()
   {
-    // title.SetActive(false);
+    title.SetActive(false);
   }
 
   private void SetPickableItems(Item[] items)

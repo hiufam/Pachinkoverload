@@ -49,6 +49,11 @@ public class Bouncer : MonoBehaviour
       hitCount -= 1;
       QuotaManager.Instance.AddPoint(2);
 
+      ScorePoint scorePoint = ScorePointPool.Instance.pool.Get();
+
+      scorePoint.transform.position = transform.position;
+      scorePoint.SetTarget(ContractManager.Instance.collector);
+
       SetHitCountText();
 
       SoundFXManager.Instance.PlaySoundFXClip(dingSound, transform, 0.4f, pitch: new(1f, 1.1f));

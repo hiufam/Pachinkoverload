@@ -37,7 +37,7 @@ public class QuotaManager : MonoBehaviour
   {
     if (
       (ContractManager.Instance.usedTime >= ContractManager.Instance.remainingTime) && 
-      (ContractManager.Instance.completedQuotas < ContractManager.Instance.quotas.Length))
+      (ContractManager.Instance.completedQuotas < ContractManager.Instance.quotas.Length) && point < quota)
     {
       return false;
     }

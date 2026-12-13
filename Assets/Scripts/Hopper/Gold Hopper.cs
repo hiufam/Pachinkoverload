@@ -75,7 +75,7 @@ public class GoldHopper : MonoBehaviour
 
     if (doublePoint)
     {
-      QuotaManager.Instance.AddPoint(ball.point * 2);
+      QuotaManager.Instance.AddPoint(ball.point * 10);
     }
     else
     {

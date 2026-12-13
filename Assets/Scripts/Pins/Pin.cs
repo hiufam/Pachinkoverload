@@ -58,12 +58,24 @@ public class Pin : MonoBehaviour
     if (isStartReward)
     {
       QuotaManager.Instance.AddPoint(4);
+
+      ScorePoint scorePoint = ScorePointPool.Instance.pool.Get();
+
+      scorePoint.transform.position = transform.position;
+      scorePoint.SetTarget(ContractManager.Instance.collector);
+
       isStartReward = false;
     }
 
     if (isNormalReward)
     {
       QuotaManager.Instance.AddPoint(1);
+
+      ScorePoint scorePoint = ScorePointPool.Instance.pool.Get();
+
+      scorePoint.transform.position = transform.position;
+      scorePoint.SetTarget(ContractManager.Instance.collector);
+
       isNormalReward = false;
     }
   }
